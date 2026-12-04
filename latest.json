@@ -1,15 +1,15 @@
 {
   "version": "0.19.15",
   "notes": "修好更新下载：改走 jsDelivr 固定清单 + 豆包 CDN，单次请求 8 秒超时，分段 18 秒无数据自动取消重试；更新包强制 .exe 扩展名；下载浮层实时显示百分比/速度/大小；多列 AI、权限重复弹窗、新标签打字搜索、地址栏与搜索建议、历史去重、截图按钮动效一并包含。",
-  "pub_date": "2026-12-04T13:50:00+00:00",
-  "url": "https://aka.doubaocdn.com/s/VuMxJaNj3L",
-  "sha256": "42ce9d68bff1b6488c23ded3534bfec59fa348886237b728a158405f92ecf2e5",
-  "size": 89936037,
+  "pub_date": "2026-12-04T13:55:00+00:00",
+  "url": "https://aka.doubaocdn.com/s/WbqpYo1Fmc",
+  "sha256": "03a51fa4a31ffb30a803a91714df5a6bb824f183dbdde4e4344566367b68d99f",
+  "size": 89936466,
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/VuMxJaNj3L",
-      "sha256": "42ce9d68bff1b6488c23ded3534bfec59fa348886237b728a158405f92ecf2e5",
-      "size": 89936037
+      "url": "https://aka.doubaocdn.com/s/WbqpYo1Fmc",
+      "sha256": "03a51fa4a31ffb30a803a91714df5a6bb824f183dbdde4e4344566367b68d99f",
+      "size": 89936466
     }
   }
 }

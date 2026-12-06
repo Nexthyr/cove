@@ -1,15 +1,15 @@
 {
-  "version": "0.19.16",
-  "notes": "下载记录可真正删除：完成项新增“删文件”，右键可“删除文件并移除记录”，浮层 X 关闭完成项会同步清出列表；多列 AI 任一列加载失败不再留白，自动回到可点击重试的骨架卡。",
-  "pub_date": "2026-12-05T12:10:00+00:00",
-  "url": "https://aka.doubaocdn.com/s/PGVpNXNiJm",
-  "sha256": "9c40a2a5fec73a948daa2f82d8f5e61507504975db2e37c11365266afad0750c",
-  "size": 89849264,
+  "version": "0.19.17",
+  "notes": "AI 侧栏真正修好了：网页按面板全高渲染，不再只显示顶部一条、下面大片空白；4 列失败会自动收回单列并提示，提示词会等页面加载好再送进输入框。下载记录/浮层卡片可彻底清除，清理文件会移到回收站，被占用也不会删不掉。",
+  "pub_date": "2026-12-06T05:05:00+00:00",
+  "url": "https://aka.doubaocdn.com/s/2UO7qMt9vF",
+  "sha256": "0a690791e94ad98335f0992e2296df55d539ab933977bc70c59cc17ef798aede",
+  "size": 89937998,
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/PGVpNXNiJm",
-      "sha256": "9c40a2a5fec73a948daa2f82d8f5e61507504975db2e37c11365266afad0750c",
-      "size": 89849264
+      "url": "https://aka.doubaocdn.com/s/2UO7qMt9vF",
+      "sha256": "0a690791e94ad98335f0992e2296df55d539ab933977bc70c59cc17ef798aede",
+      "size": 89937998
     }
   }
 }

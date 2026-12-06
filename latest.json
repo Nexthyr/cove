@@ -1,15 +1,12 @@
 {
-  "version": "0.19.17",
-  "notes": "AI 侧栏真正修好了：网页按面板全高渲染，不再只显示顶部一条、下面大片空白；4 列失败会自动收回单列并提示，提示词会等页面加载好再送进输入框。下载记录/浮层卡片可彻底清除，清理文件会移到回收站，被占用也不会删不掉。",
-  "pub_date": "2026-12-06T05:05:00+00:00",
-  "url": "https://aka.doubaocdn.com/s/2UO7qMt9vF",
-  "sha256": "0a690791e94ad98335f0992e2296df55d539ab933977bc70c59cc17ef798aede",
-  "size": 89937998,
-  "platforms": {
-    "win": {
-      "url": "https://aka.doubaocdn.com/s/2UO7qMt9vF",
-      "sha256": "0a690791e94ad98335f0992e2296df55d539ab933977bc70c59cc17ef798aede",
-      "size": 89937998
-    }
-  }
+  "version": "0.20.0",
+  "notes": "0.20.0：下载记录/文件彻底可删（含重启不复活、状态自动纠正）；地址栏与搜索建议重做；设置页按 Chrome 布局重排并加设置搜索；新增扩展中心与内置「沉浸式翻译」（双语对照/仅译文/自定义通道）",
+  "date": "2026-12-06",
+  "setup": { "url": "https://aka.doubaocdn.com/s/kkYHeYavJO", "size": 89943668, "sha256": "d916dd7910d9f70bf39b118e7316d9a13d14c0def8e397fc1c66b550ad4e6db1" },
+  "portable": { "url": "https://aka.doubaocdn.com/s/14kyg84qE2", "size": 82778241, "sha256": "4dc0f75bee1135cce7243b56c8db2626e5a307e6468399d6bb30edf20a4947c7" },
+  "full": { "url": "https://aka.doubaocdn.com/s/MWPUF6gyho", "size": 252617660, "sha256": "097dbe2c16dffd9daa42c359ababbf6b7cf1e17e3a19b0847e0254fc4219c640" },
+  "src": { "url": "https://aka.doubaocdn.com/s/DUwTkeyYUc", "size": 7139997, "sha256": "c201d929d10e551803f3934a83124699af94bbd7c820dbee9bec1865b057d587" },
+  "url": "https://aka.doubaocdn.com/s/kkYHeYavJO",
+  "size": 89943668,
+  "sha256": "d916dd7910d9f70bf39b118e7316d9a13d14c0def8e397fc1c66b550ad4e6db1"
 }

@@ -1,28 +1,28 @@
 {
-  "version": "0.20.1",
-  "notes": "沉浸式翻译按主流开源实现重做：先认正文再逐段译、跳过导航/侧栏/按钮/代码块、解除原站行数截断、按住 Ctrl 悬停单段翻译（不翻整页也能用）、跳新页自动重新对照、页内译文缓存；Bing 通道先建会话再请求；全部图标改为图形，去掉“译”字等文字图标",
+  "version": "0.20.2",
+  "notes": "F12 / Ctrl+Shift+I 统一打开内嵌开发者工具（网页改不掉）；AI 助手图标改为双星 sparkle；设置侧栏重排为常用/隐私与数据/功能/高级/其他五组；地址栏 Esc 还原当前网址、新标签自动聚焦地址栏",
   "date": "2026-12-06",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/9jqAqZKCFq",
-    "size": 89949380,
-    "sha256": "e38b61c66dfb1b267ce6b4a0e802539528c95ff210f2e44e3896d6d201f35a66"
+    "url": "https://aka.doubaocdn.com/s/yx11oaFmtV",
+    "size": 89948170,
+    "sha256": "7eca16a8c1eb7f9330985da76db337e9599df09a939189e365a510f47196e33c"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/szDRKEDvB9",
-    "size": 89634737,
-    "sha256": "31e38b338f11e656913a439b3dcbbaf1de74d4fea6b9ab5233a66f508adef206"
+    "url": "https://aka.doubaocdn.com/s/Jq0QHfdj1G",
+    "size": 89633542,
+    "sha256": "869fb92fadb0de1e8afb351e9fecec6433d10498aff14fe883bcceb815a5eeb1"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/t2sTkUsFS3",
-    "size": 126371941,
-    "sha256": "de909571b39eadc4eced5e23f5059389202cf5f6f0d2b8a64498c66bb03dc6c5"
+    "url": "https://aka.doubaocdn.com/s/B8ngdc4tZq",
+    "size": 126371853,
+    "sha256": "699a1ef8a2130a13803944482233b2f87ea5dd0deac35356396c466b95e4696c"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/uv1m2L2AUF",
-    "size": 7144614,
-    "sha256": "14878afd646555313dd266f451e33e965795384a09f7562561db9dea9b54d6fb"
+    "url": "https://aka.doubaocdn.com/s/lHQ7ktaZoP",
+    "size": 7144942,
+    "sha256": "6d03bc46b8e2e23b58284a4c6d455cba739338d43feb43460baaac9d9df2f131"
   },
-  "url": "https://aka.doubaocdn.com/s/9jqAqZKCFq",
-  "size": 89949380,
-  "sha256": "e38b61c66dfb1b267ce6b4a0e802539528c95ff210f2e44e3896d6d201f35a66"
+  "url": "https://aka.doubaocdn.com/s/yx11oaFmtV",
+  "size": 89948170,
+  "sha256": "7eca16a8c1eb7f9330985da76db337e9599df09a939189e365a510f47196e33c"
 }

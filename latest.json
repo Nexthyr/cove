@@ -1,12 +1,28 @@
 {
   "version": "0.20.1",
-  "notes": "沉浸式翻译按主流开源实现重做：先认正文再逐段译、跳过导航/侧栏/按钮/代码块、解除原站行数截断、按住 Ctrl 悬停单段翻译（不翻整页也能用）、跳新页自动重新对照、页内译文缓存；Bing 通道先建会话再请求；所有图标改为图形，去掉“译”字等文字图标",
+  "notes": "沉浸式翻译按主流开源实现重做：先认正文再逐段译、跳过导航/侧栏/按钮/代码块、解除原站行数截断、按住 Ctrl 悬停单段翻译（不翻整页也能用）、跳新页自动重新对照、页内译文缓存；Bing 通道先建会话再请求；全部图标改为图形，去掉“译”字等文字图标",
   "date": "2026-12-06",
-  "setup": { "url": "https://aka.doubaocdn.com/s/0fuBlRmDig", "size": 89949169, "sha256": "45a0480f3931302827caa6583ade2aea401c200181ef8b8ed0544d6229f6a5c0" },
-  "portable": { "url": "https://aka.doubaocdn.com/s/3UPP7jG3Kb", "size": 89634501, "sha256": "f50a187697b0b19954b61c95a13535c603954c2571ad5638f34f24333665fd15" },
-  "full": { "url": "https://aka.doubaocdn.com/s/nenseYh0xt", "size": 126371940, "sha256": "a69df35a4c913e880e7b6304d33810b3c1e27cf0ae4d0069b9952c02267b6894" },
-  "src": { "url": "https://aka.doubaocdn.com/s/trDB42B5ZA", "size": 7144612, "sha256": "b2b172bccb8a85954d2069ec4d74eefbcd572dbf558b95baac79643492d49b70" },
-  "url": "https://aka.doubaocdn.com/s/0fuBlRmDig",
-  "size": 89949169,
-  "sha256": "45a0480f3931302827caa6583ade2aea401c200181ef8b8ed0544d6229f6a5c0"
+  "setup": {
+    "url": "https://aka.doubaocdn.com/s/9jqAqZKCFq",
+    "size": 89949380,
+    "sha256": "e38b61c66dfb1b267ce6b4a0e802539528c95ff210f2e44e3896d6d201f35a66"
+  },
+  "portable": {
+    "url": "https://aka.doubaocdn.com/s/szDRKEDvB9",
+    "size": 89634737,
+    "sha256": "31e38b338f11e656913a439b3dcbbaf1de74d4fea6b9ab5233a66f508adef206"
+  },
+  "full": {
+    "url": "https://aka.doubaocdn.com/s/t2sTkUsFS3",
+    "size": 126371941,
+    "sha256": "de909571b39eadc4eced5e23f5059389202cf5f6f0d2b8a64498c66bb03dc6c5"
+  },
+  "src": {
+    "url": "https://aka.doubaocdn.com/s/uv1m2L2AUF",
+    "size": 7144614,
+    "sha256": "14878afd646555313dd266f451e33e965795384a09f7562561db9dea9b54d6fb"
+  },
+  "url": "https://aka.doubaocdn.com/s/9jqAqZKCFq",
+  "size": 89949380,
+  "sha256": "e38b61c66dfb1b267ce6b4a0e802539528c95ff210f2e44e3896d6d201f35a66"
 }

@@ -1,12 +1,12 @@
 {
   "version": "0.20.0",
-  "notes": "0.20.0：下载记录/文件彻底可删（含重启不复活、状态自动纠正）；地址栏与搜索建议重做；设置页按 Chrome 布局重排并加设置搜索；新增扩展中心与内置「沉浸式翻译」（双语对照/仅译文/自定义通道）",
+  "notes": "下载真正能删干净（记录/文件/重启不复活，下载完状态自动纠正）；地址栏与搜索建议重做，没命中也给常去站点；设置页按 Chrome 重排并加了设置搜索；新增扩展中心 + 内置沉浸式翻译（双语对照/仅译文/自定义通道）",
   "date": "2026-12-06",
-  "setup": { "url": "https://aka.doubaocdn.com/s/kkYHeYavJO", "size": 89943668, "sha256": "d916dd7910d9f70bf39b118e7316d9a13d14c0def8e397fc1c66b550ad4e6db1" },
-  "portable": { "url": "https://aka.doubaocdn.com/s/14kyg84qE2", "size": 82778241, "sha256": "4dc0f75bee1135cce7243b56c8db2626e5a307e6468399d6bb30edf20a4947c7" },
-  "full": { "url": "https://aka.doubaocdn.com/s/MWPUF6gyho", "size": 252617660, "sha256": "097dbe2c16dffd9daa42c359ababbf6b7cf1e17e3a19b0847e0254fc4219c640" },
-  "src": { "url": "https://aka.doubaocdn.com/s/DUwTkeyYUc", "size": 7139997, "sha256": "c201d929d10e551803f3934a83124699af94bbd7c820dbee9bec1865b057d587" },
-  "url": "https://aka.doubaocdn.com/s/kkYHeYavJO",
-  "size": 89943668,
-  "sha256": "d916dd7910d9f70bf39b118e7316d9a13d14c0def8e397fc1c66b550ad4e6db1"
+  "setup": { "url": "https://aka.doubaocdn.com/s/8jEOO35xxA", "size": 89944492, "sha256": "92de0c96ab0d2b640254b3d2db8d7cd8847c8e3491bed6015e6fdfbabcbe4c29" },
+  "portable": { "url": "https://aka.doubaocdn.com/s/f9u3NepIkA", "size": 89629866, "sha256": "5cbbd57943a92a017434949aaeda4af70ab699759a65827614c6114d1629240f" },
+  "full": { "url": "https://aka.doubaocdn.com/s/iYowsDRHFb", "size": 126366930, "sha256": "d7892120e2c440c4ba04084a1f12a95c468cfe006d3a534437a179eb99b2097a" },
+  "src": { "url": "https://aka.doubaocdn.com/s/40CAwVabLt", "size": 7140092, "sha256": "b412f290cb79b3df49430b16c2230f1b3109ae53ccbfbbbad6f12023fe9f8999" },
+  "url": "https://aka.doubaocdn.com/s/8jEOO35xxA",
+  "size": 89944492,
+  "sha256": "92de0c96ab0d2b640254b3d2db8d7cd8847c8e3491bed6015e6fdfbabcbe4c29"
 }

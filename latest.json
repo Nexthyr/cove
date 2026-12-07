@@ -1,28 +1,28 @@
 {
-  "version": "0.20.3",
-  "notes": "标签悬停缩略预览 + 关闭其他/关闭右侧；冷启动与开窗淡入不再闪白；设置新增「数据与迁移」（书签 HTML / 密码 CSV 导入导出）；恢复默认与清除本地数据一键；Windows 字体加厚开关；下载条目补「文件夹」「复制链接」",
+  "version": "0.20.4",
+  "notes": "快捷键补全：网页内 Ctrl+F/J/H/D/P/S、Ctrl+Tab、Ctrl+1-9、Alt+←→、Ctrl+±0、Ctrl+Shift+B 全部生效；标签右键菜单按 Chrome 重排、去掉折叠与动画；网页右键菜单统一带「检查」；Ctrl+L 全选地址、Ctrl+Shift+Delete 直达数据与迁移",
   "date": "2026-12-07",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/CwE9aBmgrn",
-    "size": 89951557,
-    "sha256": "0d7543f4b395b928e5b88a0b13755d953a6a1f17cb5b7ba69998055e32101835"
+    "url": "https://aka.doubaocdn.com/s/p8hD8lu074",
+    "size": 89952474,
+    "sha256": "567a16cd8bdd3cffd920bb8e9b6e56fa6c2cf092bd105f58afee5de69aa3ac84"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/UsodC2xv8q",
-    "size": 89636921,
-    "sha256": "5f29fd35fe4b53a68be94737df252e3b11219f34b47d6dd76c904166e3beda4b"
+    "url": "https://aka.doubaocdn.com/s/Hd0aNo6WAU",
+    "size": 89637866,
+    "sha256": "298e9ad4b3cbf585180a204142c76e340a43785f876b4f6822529d32f91d4aff"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/UzH0pdc03Q",
-    "size": 126379417,
-    "sha256": "944a48f216ed4030612d8500e9df74aab339b23bcf913b7217409b1e04b03b51"
+    "url": "https://aka.doubaocdn.com/s/fyj0kjSfxU",
+    "size": 126378957,
+    "sha256": "e5be3c0594b082dbdd6877f50382db836c0080b1fd9b18f49e397629c2e95601"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/bdFrmIREkP",
-    "size": 7150976,
-    "sha256": "cac38a594760c6df0ecb7b11c229e0343b2d3a0ed13d42a83b37792f498dd3ee"
+    "url": "https://aka.doubaocdn.com/s/UQUNF3e7zV",
+    "size": 7152530,
+    "sha256": "b056fa4bf27574b425dfc28ec8fa92422def1af0e413c15077f660da7a61ffaa"
   },
-  "url": "https://aka.doubaocdn.com/s/CwE9aBmgrn",
-  "size": 89951557,
-  "sha256": "0d7543f4b395b928e5b88a0b13755d953a6a1f17cb5b7ba69998055e32101835"
+  "url": "https://aka.doubaocdn.com/s/p8hD8lu074",
+  "size": 89952474,
+  "sha256": "567a16cd8bdd3cffd920bb8e9b6e56fa6c2cf092bd105f58afee5de69aa3ac84"
 }

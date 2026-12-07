@@ -1,28 +1,28 @@
 {
-  "version": "0.20.2",
-  "notes": "F12 / Ctrl+Shift+I 统一打开内嵌开发者工具（网页改不掉）；AI 助手图标改为双星 sparkle；设置侧栏重排为常用/隐私与数据/功能/高级/其他五组；地址栏 Esc 还原当前网址、新标签自动聚焦地址栏",
-  "date": "2026-12-06",
+  "version": "0.20.3",
+  "notes": "标签悬停缩略预览 + 关闭其他/关闭右侧；冷启动与开窗淡入不再闪白；设置新增「数据与迁移」（书签 HTML / 密码 CSV 导入导出）；恢复默认与清除本地数据一键；Windows 字体加厚开关；下载条目补「文件夹」「复制链接」",
+  "date": "2026-12-07",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/yx11oaFmtV",
-    "size": 89948170,
-    "sha256": "7eca16a8c1eb7f9330985da76db337e9599df09a939189e365a510f47196e33c"
+    "url": "https://aka.doubaocdn.com/s/CwE9aBmgrn",
+    "size": 89951557,
+    "sha256": "0d7543f4b395b928e5b88a0b13755d953a6a1f17cb5b7ba69998055e32101835"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/Jq0QHfdj1G",
-    "size": 89633542,
-    "sha256": "869fb92fadb0de1e8afb351e9fecec6433d10498aff14fe883bcceb815a5eeb1"
+    "url": "https://aka.doubaocdn.com/s/UsodC2xv8q",
+    "size": 89636921,
+    "sha256": "5f29fd35fe4b53a68be94737df252e3b11219f34b47d6dd76c904166e3beda4b"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/B8ngdc4tZq",
-    "size": 126371853,
-    "sha256": "699a1ef8a2130a13803944482233b2f87ea5dd0deac35356396c466b95e4696c"
+    "url": "https://aka.doubaocdn.com/s/UzH0pdc03Q",
+    "size": 126379417,
+    "sha256": "944a48f216ed4030612d8500e9df74aab339b23bcf913b7217409b1e04b03b51"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/lHQ7ktaZoP",
-    "size": 7144942,
-    "sha256": "6d03bc46b8e2e23b58284a4c6d455cba739338d43feb43460baaac9d9df2f131"
+    "url": "https://aka.doubaocdn.com/s/bdFrmIREkP",
+    "size": 7150976,
+    "sha256": "cac38a594760c6df0ecb7b11c229e0343b2d3a0ed13d42a83b37792f498dd3ee"
   },
-  "url": "https://aka.doubaocdn.com/s/yx11oaFmtV",
-  "size": 89948170,
-  "sha256": "7eca16a8c1eb7f9330985da76db337e9599df09a939189e365a510f47196e33c"
+  "url": "https://aka.doubaocdn.com/s/CwE9aBmgrn",
+  "size": 89951557,
+  "sha256": "0d7543f4b395b928e5b88a0b13755d953a6a1f17cb5b7ba69998055e32101835"
 }

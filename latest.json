@@ -1,22 +1,22 @@
 {
-  "version": "0.20.7",
+  "version": "0.20.8",
   "date": "2026-12-08",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/AtzDDBASWs",
-    "size": 89952746,
-    "sha256": "8518f7853273a0c3d6786a4b089e28252ab5a61d9b1334f0445123cd9610ea81"
+    "url": "https://aka.doubaocdn.com/s/Gio5gD1wqn",
+    "size": 89955503,
+    "sha256": "095dbf00fee633c322e4ebabed56d14ec3bf3db59d6661d25948c9ac11656211"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/b1ZIisnzMT",
-    "size": 89638115
+    "url": "https://aka.doubaocdn.com/s/1NUOVHbyEq",
+    "size": 89640879
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/UHtMM9o8LK",
-    "size": 126380722
+    "url": "https://aka.doubaocdn.com/s/B6FYBVZQ2Q",
+    "size": 126382331
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/CSGBJj5Am5",
-    "size": 7153455
+    "url": "https://aka.doubaocdn.com/s/Cu0mNwuDLp",
+    "size": 7154740
   },
-  "notes": "官网/标签 favicon 换真图标；标签右键一键加书签；标签条空白右键菜单"
+  "notes": "加载进度条连点刷新不再卡死；地址栏粘贴即打开；中文输入法回车保护；切标签静音 IPC 去重"
 }

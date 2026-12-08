@@ -1,28 +1,28 @@
 {
-  "version": "0.20.4",
-  "notes": "快捷键补全：网页内 Ctrl+F/J/H/D/P/S、Ctrl+Tab、Ctrl+1-9、Alt+←→、Ctrl+±0、Ctrl+Shift+B 全部生效；标签右键菜单按 Chrome 重排、去掉折叠与动画；网页右键菜单统一带「检查」；Ctrl+L 全选地址、Ctrl+Shift+Delete 直达数据与迁移",
-  "date": "2026-12-07",
+  "version": "0.20.5",
+  "date": "2026-12-08",
+  "notes": "网页右键改回应用内自绘菜单（主题同色、瞬时弹出、条目收窄带检查）；设置不再叠重复标签、窄窗口标签条不塌陷；新标签页快捷方式统一品牌字母方块并分层浮现；官网换真图标、字体统一、去掉全局平滑滚动、配图改 2 倍近距裁切",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/p8hD8lu074",
-    "size": 89952474,
-    "sha256": "567a16cd8bdd3cffd920bb8e9b6e56fa6c2cf092bd105f58afee5de69aa3ac84"
+    "url": "https://aka.doubaocdn.com/s/9Ld1jK2M6Y",
+    "size": 89953243,
+    "sha256": "ac8bc5111c15b074c19107cd1a4dcabd14771448ae324e81a34b61d804747982"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/Hd0aNo6WAU",
-    "size": 89637866,
-    "sha256": "298e9ad4b3cbf585180a204142c76e340a43785f876b4f6822529d32f91d4aff"
+    "url": "https://aka.doubaocdn.com/s/L0DaUVoVSR",
+    "size": 89638608,
+    "sha256": "68ae251a132a04f9b67eb11b8b912ad7800a76280c23415fa610b61d9132d180"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/fyj0kjSfxU",
-    "size": 126378957,
-    "sha256": "e5be3c0594b082dbdd6877f50382db836c0080b1fd9b18f49e397629c2e95601"
+    "url": "https://aka.doubaocdn.com/s/5AAHGzTU9H",
+    "size": 126380667,
+    "sha256": "6d39ddfe114d2856eb67698c50fd74998b9f83c9a53eaed306083bcbc7dcde1f"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/UQUNF3e7zV",
-    "size": 7152530,
-    "sha256": "b056fa4bf27574b425dfc28ec8fa92422def1af0e413c15077f660da7a61ffaa"
+    "url": "https://aka.doubaocdn.com/s/R40cGuLeYQ",
+    "size": 7152969,
+    "sha256": "083f61c3e81ee59970f28cfcf3c1e1f9eeefbf8d8742ac03b7dcc1b781aea9de"
   },
-  "url": "https://aka.doubaocdn.com/s/p8hD8lu074",
-  "size": 89952474,
-  "sha256": "567a16cd8bdd3cffd920bb8e9b6e56fa6c2cf092bd105f58afee5de69aa3ac84"
+  "url": "https://aka.doubaocdn.com/s/9Ld1jK2M6Y",
+  "size": 89953243,
+  "sha256": "ac8bc5111c15b074c19107cd1a4dcabd14771448ae324e81a34b61d804747982"
 }

@@ -1,28 +1,22 @@
 {
-  "version": "0.20.5",
+  "version": "0.20.6",
   "date": "2026-12-08",
-  "notes": "网页右键改回应用内自绘菜单（主题同色、瞬时弹出、条目收窄带检查）；设置不再叠重复标签、窄窗口标签条不塌陷；新标签页快捷方式统一品牌字母方块并分层浮现；官网换真图标、字体统一、去掉全局平滑滚动、配图改 2 倍近距裁切",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/9Ld1jK2M6Y",
-    "size": 89953243,
-    "sha256": "ac8bc5111c15b074c19107cd1a4dcabd14771448ae324e81a34b61d804747982"
+    "url": "https://aka.doubaocdn.com/s/YqcststNjf",
+    "size": 89952934,
+    "sha256": "5993641b0d6fa82b01c8e5b62559bb9c774dd70f6283358eb3d72632505d8f8c"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/L0DaUVoVSR",
-    "size": 89638608,
-    "sha256": "68ae251a132a04f9b67eb11b8b912ad7800a76280c23415fa610b61d9132d180"
+    "url": "https://aka.doubaocdn.com/s/WapRnw1xLd",
+    "size": 89638269
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/5AAHGzTU9H",
-    "size": 126380667,
-    "sha256": "6d39ddfe114d2856eb67698c50fd74998b9f83c9a53eaed306083bcbc7dcde1f"
+    "url": "https://aka.doubaocdn.com/s/fXDtnd7M1N",
+    "size": 126380775
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/R40cGuLeYQ",
-    "size": 7152969,
-    "sha256": "083f61c3e81ee59970f28cfcf3c1e1f9eeefbf8d8742ac03b7dcc1b781aea9de"
+    "url": "https://aka.doubaocdn.com/s/BXGZQ4twQz",
+    "size": 7153082
   },
-  "url": "https://aka.doubaocdn.com/s/9Ld1jK2M6Y",
-  "size": 89953243,
-  "sha256": "ac8bc5111c15b074c19107cd1a4dcabd14771448ae324e81a34b61d804747982"
+  "notes": "新标签页原生 favicon 与四行版式、关闭按钮判定框放大、安装不再弹命令窗口"
 }

@@ -1,22 +1,22 @@
 {
-  "version": "0.20.6",
+  "version": "0.20.7",
   "date": "2026-12-08",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/YqcststNjf",
-    "size": 89952934,
-    "sha256": "5993641b0d6fa82b01c8e5b62559bb9c774dd70f6283358eb3d72632505d8f8c"
+    "url": "https://aka.doubaocdn.com/s/AtzDDBASWs",
+    "size": 89952746,
+    "sha256": "8518f7853273a0c3d6786a4b089e28252ab5a61d9b1334f0445123cd9610ea81"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/WapRnw1xLd",
-    "size": 89638269
+    "url": "https://aka.doubaocdn.com/s/b1ZIisnzMT",
+    "size": 89638115
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/fXDtnd7M1N",
-    "size": 126380775
+    "url": "https://aka.doubaocdn.com/s/UHtMM9o8LK",
+    "size": 126380722
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/BXGZQ4twQz",
-    "size": 7153082
+    "url": "https://aka.doubaocdn.com/s/CSGBJj5Am5",
+    "size": 7153455
   },
-  "notes": "新标签页原生 favicon 与四行版式、关闭按钮判定框放大、安装不再弹命令窗口"
+  "notes": "官网/标签 favicon 换真图标；标签右键一键加书签；标签条空白右键菜单"
 }

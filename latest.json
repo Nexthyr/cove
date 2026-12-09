@@ -1,25 +1,31 @@
 {
-  "version": "0.20.9",
+  "version": "0.20.10",
   "date": "2026-12-09",
-  "url": "https://aka.doubaocdn.com/s/6LI7p5ANcD",
-  "size": 89954802,
-  "sha256": "404562a519bd1a70aec92a5ac82a4ce0d19596ab51fdef09b3d52ad5c290759a",
+  "url": "https://aka.doubaocdn.com/s/MnpkJbHSUX",
+  "size": 89955343,
+  "sha256": "87c3834cce8a4af0b728088a97d24befe28085e22dda3950649c117a74fb0e67",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/6LI7p5ANcD",
-    "size": 89954802,
-    "sha256": "404562a519bd1a70aec92a5ac82a4ce0d19596ab51fdef09b3d52ad5c290759a"
+    "url": "https://aka.doubaocdn.com/s/MnpkJbHSUX",
+    "size": 89955343,
+    "sha256": "87c3834cce8a4af0b728088a97d24befe28085e22dda3950649c117a74fb0e67"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/HQtyNO0YUw",
-    "size": 89640135
+    "url": "https://aka.doubaocdn.com/s/8VfQ9TH7aT",
+    "size": 89640708
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/Vtn98Op6xa",
-    "size": 126382316
+    "url": "https://aka.doubaocdn.com/s/yAeU27BAe9",
+    "size": 126385600
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/YA3ZpsA5Lj",
-    "size": 7155342
+    "url": "https://aka.doubaocdn.com/s/UPuYeDHgJM",
+    "size": 7156458
   },
-  "notes": "修复检查更新读不到清单；网页标题/图标重绘合并到一帧；关掉窗口遮挡停帧"
+  "notes": [
+    "新标签页/书签栏图标：真 favicon 一到就把兜底地球摘掉，不再出现右上角小地球角标（与 Chrome 一致）",
+    "设置开关即时生效：点击当场变色，不再整页重画，开关不再卡半秒",
+    "无痕绝对无痕：不写会话快照、不写全局配置、下载续传记录不进公共清单、不向第三方图标服务暴露域名、新标签页不显示最近访问；左上角常驻紫色面具",
+    "内置页（设置/历史记录/下载/书签）打开与重绘走缓存路径，不再卡顿",
+    "标签右键一键「添加到书签 Ctrl+D」，标签条空白右键可新建/重新打开关闭的标签/关闭全部"
+  ]
 }

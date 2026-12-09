@@ -1,22 +1,25 @@
 {
-  "version": "0.20.8",
-  "date": "2026-12-08",
+  "version": "0.20.9",
+  "date": "2026-12-09",
+  "url": "https://aka.doubaocdn.com/s/6LI7p5ANcD",
+  "size": 89954802,
+  "sha256": "404562a519bd1a70aec92a5ac82a4ce0d19596ab51fdef09b3d52ad5c290759a",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/Gio5gD1wqn",
-    "size": 89955503,
-    "sha256": "095dbf00fee633c322e4ebabed56d14ec3bf3db59d6661d25948c9ac11656211"
+    "url": "https://aka.doubaocdn.com/s/6LI7p5ANcD",
+    "size": 89954802,
+    "sha256": "404562a519bd1a70aec92a5ac82a4ce0d19596ab51fdef09b3d52ad5c290759a"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/1NUOVHbyEq",
-    "size": 89640879
+    "url": "https://aka.doubaocdn.com/s/HQtyNO0YUw",
+    "size": 89640135
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/B6FYBVZQ2Q",
-    "size": 126382331
+    "url": "https://aka.doubaocdn.com/s/Vtn98Op6xa",
+    "size": 126382316
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/Cu0mNwuDLp",
-    "size": 7154740
+    "url": "https://aka.doubaocdn.com/s/YA3ZpsA5Lj",
+    "size": 7155342
   },
-  "notes": "加载进度条连点刷新不再卡死；地址栏粘贴即打开；中文输入法回车保护；切标签静音 IPC 去重"
+  "notes": "修复检查更新读不到清单；网页标题/图标重绘合并到一帧；关掉窗口遮挡停帧"
 }

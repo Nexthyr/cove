@@ -1,1 +1,34 @@
-{"version":"0.22.0"}
+{
+  "version": "0.22.0",
+  "date": "2026-12-10",
+  "url": "https://aka.doubaocdn.com/s/dQK2lPGKs2",
+  "size": 89958766,
+  "sha256": "47a6232a12da6179c65b62b62ed9bf3745f89a819e65a8027a09c7ceccce4e1b",
+  "setup": {
+    "url": "https://aka.doubaocdn.com/s/dQK2lPGKs2",
+    "size": 89958766,
+    "sha256": "47a6232a12da6179c65b62b62ed9bf3745f89a819e65a8027a09c7ceccce4e1b"
+  },
+  "portable": {
+    "url": "https://aka.doubaocdn.com/s/PaCw5jjLnG",
+    "size": 89644134,
+    "sha256": "4a8ca940cabc75d45a4f386fe5395b18089f634fda7be439584d16d4017cfa1c"
+  },
+  "full": {
+    "url": "https://aka.doubaocdn.com/s/QDwJjyVewO",
+    "size": 126385877,
+    "sha256": "fb5f0acc99e8307e1f7860793f22398666efbad25067efda037d2770498e2e5c"
+  },
+  "src": {
+    "url": "https://aka.doubaocdn.com/s/pcUR67a42e",
+    "size": 5254143,
+    "sha256": "46ae3d06f95929a8abe372c518aa79e05761ee0743d12b03ce8917d046f51ec2"
+  },
+  "notes": [
+    "内置页按区块局部更新，设置切分区只换右侧内容",
+    "地址栏建议内存索引 + 120ms 防抖，联网建议 300ms 防抖",
+    "启动把非首屏模块挪到空闲时初始化，窗口先能用",
+    "新增性能页：切标签 / 内置页 / 写盘耗时与后台冻结时间设置",
+    "修：切回网页视图不再隐形、隐藏标签静音、切走前保存表单、冻结完整还原"
+  ]
+}

@@ -1,31 +1,33 @@
 {
-  "version": "0.20.10",
-  "date": "2026-12-09",
-  "url": "https://aka.doubaocdn.com/s/MnpkJbHSUX",
-  "size": 89955343,
-  "sha256": "87c3834cce8a4af0b728088a97d24befe28085e22dda3950649c117a74fb0e67",
+  "version": "0.21.0",
+  "date": "2026-12-10",
+  "url": "https://aka.doubaocdn.com/s/WM4QUzFY9V",
+  "size": 89955778,
+  "sha256": "483807f599feb65e724090489f9e1386b13f380a2e3a03d617d82205f9adb460",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/MnpkJbHSUX",
-    "size": 89955343,
-    "sha256": "87c3834cce8a4af0b728088a97d24befe28085e22dda3950649c117a74fb0e67"
+    "url": "https://aka.doubaocdn.com/s/WM4QUzFY9V",
+    "size": 89955778,
+    "sha256": "483807f599feb65e724090489f9e1386b13f380a2e3a03d617d82205f9adb460"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/8VfQ9TH7aT",
-    "size": 89640708
+    "url": "https://aka.doubaocdn.com/s/Cz7DUnKZGL",
+    "size": 89641105,
+    "sha256": "044e401c5aa0f083deed1ef0d3fabc9e516eb6f4a16cd8ae0888c7377ffbd838"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/yAeU27BAe9",
-    "size": 126385600
+    "url": "https://aka.doubaocdn.com/s/X1cQTBfgyr",
+    "size": 126383677,
+    "sha256": "9eaa5c57fba9ba5bcd757fbeaeee990660767fcba463519c5a6e0f2fdf355ebd"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/UPuYeDHgJM",
-    "size": 7156458
+    "url": "https://aka.doubaocdn.com/s/ZXSijyjjDn",
+    "size": 5251726,
+    "sha256": "0cf2d7bde33ca26136733c76264280a862a813d0171d9f1a3778f4f49467d56b"
   },
   "notes": [
-    "新标签页/书签栏图标：真 favicon 一到就把兜底地球摘掉，不再出现右上角小地球角标（与 Chrome 一致）",
-    "设置开关即时生效：点击当场变色，不再整页重画，开关不再卡半秒",
-    "无痕绝对无痕：不写会话快照、不写全局配置、下载续传记录不进公共清单、不向第三方图标服务暴露域名、新标签页不显示最近访问；左上角常驻紫色面具",
-    "内置页（设置/历史记录/下载/书签）打开与重绘走缓存路径，不再卡顿",
-    "标签右键一键「添加到书签 Ctrl+D」，标签条空白右键可新建/重新打开关闭的标签/关闭全部"
+    "网页表单状态不再每 9 秒轮询，改在失焦/切后台/关窗前各存一次 + 60 秒兜底，减少常驻开销",
+    "下载记录对账从每 4 秒一次改为 30 秒兜底，下载刚结束立即补一次，不再高频读盘",
+    "切标签先隐藏旧视图再挂新视图；视图集合没变时跳过整圈重排，标签越多越明显",
+    "后台标签闲置 10 分钟自动冻结（停定时器/动画/媒体，状态保留），切回即解冻；30 分钟或内存紧张时再休眠"
   ]
 }

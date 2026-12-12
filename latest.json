@@ -1,34 +1,33 @@
 {
-  "version": "0.22.0",
-  "date": "2026-12-10",
-  "url": "https://aka.doubaocdn.com/s/dQK2lPGKs2",
-  "size": 89958766,
-  "sha256": "47a6232a12da6179c65b62b62ed9bf3745f89a819e65a8027a09c7ceccce4e1b",
+  "version": "0.22.1",
+  "date": "2026-12-12",
+  "url": "https://aka.doubaocdn.com/s/glBTJ1cJGs",
+  "size": 89957840,
+  "sha256": "7e1e935c8ac76256969146287dc1a7f4456c7b565f50891fcc60f9ab4d34eaa6",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/dQK2lPGKs2",
-    "size": 89958766,
-    "sha256": "47a6232a12da6179c65b62b62ed9bf3745f89a819e65a8027a09c7ceccce4e1b"
+    "url": "https://aka.doubaocdn.com/s/glBTJ1cJGs",
+    "size": 89957840,
+    "sha256": "7e1e935c8ac76256969146287dc1a7f4456c7b565f50891fcc60f9ab4d34eaa6"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/PaCw5jjLnG",
-    "size": 89644134,
-    "sha256": "4a8ca940cabc75d45a4f386fe5395b18089f634fda7be439584d16d4017cfa1c"
+    "url": "https://aka.doubaocdn.com/s/DAalqHbTZb",
+    "size": 89643230,
+    "sha256": "c6d3a739a25905a02d0338563ff2499f04e7089873f4b2f8660def69cb34f245"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/QDwJjyVewO",
-    "size": 126385877,
-    "sha256": "fb5f0acc99e8307e1f7860793f22398666efbad25067efda037d2770498e2e5c"
+    "url": "https://aka.doubaocdn.com/s/rCbG2HVGiD",
+    "size": 126387053,
+    "sha256": "9c33c6483d37a8f392b932e57b965fa323d2b0c09a2b6c9d79de55f730c62386"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/pcUR67a42e",
-    "size": 5254143,
-    "sha256": "46ae3d06f95929a8abe372c518aa79e05761ee0743d12b03ce8917d046f51ec2"
+    "url": "https://aka.doubaocdn.com/s/VOQ0sw1VQn",
+    "size": 5254403,
+    "sha256": "29f43bea404deb1c9f5c1de56a64539df87c432bf05b048927689603f9a3a74a"
   },
   "notes": [
-    "内置页按区块局部更新，设置切分区只换右侧内容",
-    "地址栏建议内存索引 + 120ms 防抖，联网建议 300ms 防抖",
-    "启动把非首屏模块挪到空闲时初始化，窗口先能用",
-    "新增性能页：切标签 / 内置页 / 写盘耗时与后台冻结时间设置",
-    "修：切回网页视图不再隐形、隐藏标签静音、切走前保存表单、冻结完整还原"
+    "窗口控件按 Chrome 摆位：贴屏幕右上角，三键各 46×32",
+    "关闭键一次点击直接关窗，悬停整块变红；最小化/最大化悬停浅灰",
+    "最大化后图标自动切成还原图标，标题同步",
+    "全屏时收起窗口控件，角落还给内容"
   ]
 }

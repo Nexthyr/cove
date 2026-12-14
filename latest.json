@@ -1,36 +1,16 @@
 {
-  "version": "0.24.1",
+  "version": "0.25.0",
   "date": "2026-12-14",
-  "url": "https://aka.doubaocdn.com/s/ZzkYCaumNm",
-  "size": 90080854,
-  "sha256": "51bdccfa1f8ea81923509f1a26bbd29b28b64b7482afd6f079a954b14d224df6",
-  "setup": {
-    "url": "https://aka.doubaocdn.com/s/ZzkYCaumNm",
-    "size": 90080854,
-    "sha256": "51bdccfa1f8ea81923509f1a26bbd29b28b64b7482afd6f079a954b14d224df6"
-  },
-  "portable": {
-    "url": "https://aka.doubaocdn.com/s/y9KaWGNFVS",
-    "size": 89766247,
-    "sha256": "0735743dd7f6e0c6cd15cc875fdd5969fa444ab9a27f90894f8df2236021dfaa"
-  },
-  "full": {
-    "url": "https://aka.doubaocdn.com/s/V129ZUV2f7",
-    "size": 126515742,
-    "sha256": "4dd25d858c18b0cc846790e43504aa2fbd2ee11c40fffca8ab471241acd92bb7"
-  },
-  "src": {
-    "url": "https://aka.doubaocdn.com/s/lE8yag39ke",
-    "size": 7211982,
-    "sha256": "f17e158b28429116296023736e58429cc1309d97e8ae1f03b27eb47e1bd64259"
-  },
   "notes": [
-    "固定标签只显示网站原本的 favicon：标题、关闭键、声音键全部收起，宽度 36px、图标 18px 居中；只有真的静音时才在右下角出现小角标",
-    "每站点缩放：Ctrl +/-、Ctrl+滚轮、触控板捏合只调当前网站，地址栏徽标一键回 100%",
-    "媒体面板：播放/暂停、前后 10 秒、静音、画中画，接入系统媒体键与 SMTC",
-    "扩展权限清单：功能权限中文化、敏感项橙标，站点访问逐条列出（MV2/MV3/内容脚本）",
-    "触控板双指横滑前进/后退、捏合缩放，横向滚动区不误触，可分别关闭",
-    "键盘与无障碍：标签 Enter/空格激活、左右键切换、Delete 关闭，分组头可键盘操作",
-    "修复导航后网址未回写导致地址栏、站点缩放与权限面板失准；扩展页首次打开空白；地址栏失焦不还原；主会话拼写词典未生效"
-  ]
+    "顶栏改成三行三组：标签 / 导航与地址 / 工具，不再挤在一行；工具区左右分组，常用页内动作在左，AI、个人资料、设置、菜单在右。",
+    "网页右键菜单精简为 Chrome 式短菜单：空白处 8 项 + 更多操作；选中文字、链接、图片、视频只显示对应项。",
+    "哔哩哔哩等站点自己拦右键时，完整保留站点原生菜单，不再被 Cove 菜单盖住。",
+    "点击网页、滚动页面或按 Esc 会自动收起右键菜单和选中浮条，菜单不会一直挂住。",
+    "选中文字浮条重做：同步抓取选区，B 站清选区后也能出现；贴在选区下方，不再盖住选中的文字；切换标签或换页自动收起。",
+    "右键复制选中文字改为直接写剪贴板，点菜单后网页失焦也不会复制失败。"
+  ],
+  "setup": { "url": "https://aka.doubaocdn.com/s/TxNtZP6vIx", "size": 90082294, "sha256": "db388c40e3a80ed73820aada716c780d250d85fdf4217847bbc6ffd6a58c02a6" },
+  "portable": { "url": "https://aka.doubaocdn.com/s/Cqt0S47t5c", "size": 89767677, "sha256": "b185daeba4ca08685aa1f52b7a71ca37a7455ce37a681a61418f1482c1d10bc1" },
+  "full": { "url": "https://aka.doubaocdn.com/s/n6MHneeutC", "size": 126518872, "sha256": "67b4eee2cbe78cc65e2d1e48e92c5049e371cc0c5fc6420c28e2eff720469bdb" },
+  "src": { "url": "https://aka.doubaocdn.com/s/UQ8VK3HK33", "size": 7214618, "sha256": "182f8b79d1d7bcde5b02cb4599783330edddef862f0e9901bbdd2ca5f367daa3" }
 }

@@ -1,33 +1,35 @@
 {
-  "version": "0.22.1",
-  "date": "2026-12-12",
-  "url": "https://aka.doubaocdn.com/s/glBTJ1cJGs",
-  "size": 89957840,
-  "sha256": "7e1e935c8ac76256969146287dc1a7f4456c7b565f50891fcc60f9ab4d34eaa6",
+  "version": "0.23.0",
+  "date": "2026-12-14",
+  "url": "https://aka.doubaocdn.com/s/qF3hBigkgY",
+  "size": 90074869,
+  "sha256": "cb62257a0cbe7ee077a82d39b7d85d9bdc2a74c8c10438289ec3b280d7293add",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/glBTJ1cJGs",
-    "size": 89957840,
-    "sha256": "7e1e935c8ac76256969146287dc1a7f4456c7b565f50891fcc60f9ab4d34eaa6"
+    "url": "https://aka.doubaocdn.com/s/qF3hBigkgY",
+    "size": 90074869,
+    "sha256": "cb62257a0cbe7ee077a82d39b7d85d9bdc2a74c8c10438289ec3b280d7293add"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/DAalqHbTZb",
-    "size": 89643230,
-    "sha256": "c6d3a739a25905a02d0338563ff2499f04e7089873f4b2f8660def69cb34f245"
+    "url": "https://aka.doubaocdn.com/s/c7yzDRo9O8",
+    "size": 89760248,
+    "sha256": "b9f0a9750781d0af940ab2e0562dfa18cc5de70013ea60bcab3c9dbc1e241bb8"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/rCbG2HVGiD",
-    "size": 126387053,
-    "sha256": "9c33c6483d37a8f392b932e57b965fa323d2b0c09a2b6c9d79de55f730c62386"
+    "url": "https://aka.doubaocdn.com/s/iZWbLVvpCi",
+    "size": 126505635,
+    "sha256": "7d2e76d220fdfb8a24d46a4b3c9cb92a3e75684c1cd19d82fa404a0c6fb0830e"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/VOQ0sw1VQn",
-    "size": 5254403,
-    "sha256": "29f43bea404deb1c9f5c1de56a64539df87c432bf05b048927689603f9a3a74a"
+    "url": "https://aka.doubaocdn.com/s/HMVQqKwk39",
+    "size": 7201973,
+    "sha256": "7b66e4d82da286bb1dc98a68498c02575d540d365f4e19b3afda1f0bf6e2ecb"
   },
   "notes": [
-    "窗口控件按 Chrome 摆位：贴屏幕右上角，三键各 46×32",
-    "关闭键一次点击直接关窗，悬停整块变红；最小化/最大化悬停浅灰",
-    "最大化后图标自动切成还原图标，标题同步",
-    "全屏时收起窗口控件，角落还给内容"
+    "新增托盘常驻：关窗可最小化到托盘，托盘单/双击恢复，右键菜单可直接开新标签或退出",
+    "下载进行中关窗会先问一次：留在托盘继续下，还是退出并中断下载",
+    "可设为系统默认浏览器，http/https/.htm/.html 都走 Cove（Windows 设置页一键登记）",
+    "记住窗口尺寸与位置，副屏断开也不会跑到屏幕外；拆出的小窗同样记忆",
+    "拼写检查开关进入系统设置，中英双语词典即时生效",
+    "网页全屏自动收起顶栏与标签栏，Esc 退出；视频右键支持画中画播放"
   ]
 }

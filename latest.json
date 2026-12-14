@@ -1,36 +1,36 @@
 {
-  "version": "0.24.0",
+  "version": "0.24.1",
   "date": "2026-12-14",
-  "url": "https://aka.doubaocdn.com/s/w2QbS0NYor",
-  "size": 90080685,
-  "sha256": "05ca3d56be5e48f3431ea471161c7d16007cf0369ac085fcc436e8a84dec1af4",
+  "url": "https://aka.doubaocdn.com/s/ZzkYCaumNm",
+  "size": 90080854,
+  "sha256": "51bdccfa1f8ea81923509f1a26bbd29b28b64b7482afd6f079a954b14d224df6",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/w2QbS0NYor",
-    "size": 90080685,
-    "sha256": "05ca3d56be5e48f3431ea471161c7d16007cf0369ac085fcc436e8a84dec1af4"
+    "url": "https://aka.doubaocdn.com/s/ZzkYCaumNm",
+    "size": 90080854,
+    "sha256": "51bdccfa1f8ea81923509f1a26bbd29b28b64b7482afd6f079a954b14d224df6"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/iefKsvFwEH",
-    "size": 89766053,
-    "sha256": "a9aff8644fc7b577e1ffd3c9e7d3519400ddb6399a6c983ce536290d4a82b161"
+    "url": "https://aka.doubaocdn.com/s/y9KaWGNFVS",
+    "size": 89766247,
+    "sha256": "0735743dd7f6e0c6cd15cc875fdd5969fa444ab9a27f90894f8df2236021dfaa"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/V8kW4Wlcvb",
-    "size": 126515722,
-    "sha256": "203c4781dcbf75b465b8f87d191a201e81669de0c9b20705f1e9999613e27b71"
+    "url": "https://aka.doubaocdn.com/s/V129ZUV2f7",
+    "size": 126515742,
+    "sha256": "4dd25d858c18b0cc846790e43504aa2fbd2ee11c40fffca8ab471241acd92bb7"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/YNor3TSgA3",
-    "size": 7211793,
-    "sha256": "44cad443ae6165aaf55f05b4bc4d4fffe1ee7531e4ee3886a4e81115a97068ad"
+    "url": "https://aka.doubaocdn.com/s/lE8yag39ke",
+    "size": 7211982,
+    "sha256": "f17e158b28429116296023736e58429cc1309d97e8ae1f03b27eb47e1bd64259"
   },
   "notes": [
-    "每站点缩放：Ctrl +/-、Ctrl+滚轮、触控板捏合都只调当前网站，地址栏徽标一键回 100%，可在设置里关掉",
-    "工具栏媒体面板：网页一开播就出现，支持播放/暂停、前后 10 秒、静音、画中画，并接入系统媒体键与 SMTC",
-    "扩展权限清单：功能权限中文化并给敏感项橙色标记，站点访问逐条列出（MV2/MV3 与内容脚本都能识别）",
-    "触控板手势：双指横滑前进/后退、捏合缩放，遇到横向滚动区不会误触，可分别关闭",
-    "键盘与无障碍：标签具备 tablist/tab 语义，Enter/空格激活、左右键切换、Delete 关闭，分组头也能键盘操作",
-    "界面语言：简体中文 / English 切换，顶栏按钮、右键菜单、设置导航与页面标题跟着变（正文仍中文）",
-    "修复：网页导航后标签网址未回写导致地址栏、站点缩放与权限面板失准；扩展页首次打开列表空白；后台误抢系统媒体键；地址栏失焦不还原；开机最小化闪现；主会话拼写词典未生效"
+    "固定标签只显示网站原本的 favicon：标题、关闭键、声音键全部收起，宽度 36px、图标 18px 居中；只有真的静音时才在右下角出现小角标",
+    "每站点缩放：Ctrl +/-、Ctrl+滚轮、触控板捏合只调当前网站，地址栏徽标一键回 100%",
+    "媒体面板：播放/暂停、前后 10 秒、静音、画中画，接入系统媒体键与 SMTC",
+    "扩展权限清单：功能权限中文化、敏感项橙标，站点访问逐条列出（MV2/MV3/内容脚本）",
+    "触控板双指横滑前进/后退、捏合缩放，横向滚动区不误触，可分别关闭",
+    "键盘与无障碍：标签 Enter/空格激活、左右键切换、Delete 关闭，分组头可键盘操作",
+    "修复导航后网址未回写导致地址栏、站点缩放与权限面板失准；扩展页首次打开空白；地址栏失焦不还原；主会话拼写词典未生效"
   ]
 }

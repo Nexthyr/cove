@@ -1,35 +1,36 @@
 {
-  "version": "0.23.0",
+  "version": "0.24.0",
   "date": "2026-12-14",
-  "url": "https://aka.doubaocdn.com/s/qF3hBigkgY",
-  "size": 90074869,
-  "sha256": "cb62257a0cbe7ee077a82d39b7d85d9bdc2a74c8c10438289ec3b280d7293add",
+  "url": "https://aka.doubaocdn.com/s/w2QbS0NYor",
+  "size": 90080685,
+  "sha256": "05ca3d56be5e48f3431ea471161c7d16007cf0369ac085fcc436e8a84dec1af4",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/qF3hBigkgY",
-    "size": 90074869,
-    "sha256": "cb62257a0cbe7ee077a82d39b7d85d9bdc2a74c8c10438289ec3b280d7293add"
+    "url": "https://aka.doubaocdn.com/s/w2QbS0NYor",
+    "size": 90080685,
+    "sha256": "05ca3d56be5e48f3431ea471161c7d16007cf0369ac085fcc436e8a84dec1af4"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/c7yzDRo9O8",
-    "size": 89760248,
-    "sha256": "b9f0a9750781d0af940ab2e0562dfa18cc5de70013ea60bcab3c9dbc1e241bb8"
+    "url": "https://aka.doubaocdn.com/s/iefKsvFwEH",
+    "size": 89766053,
+    "sha256": "a9aff8644fc7b577e1ffd3c9e7d3519400ddb6399a6c983ce536290d4a82b161"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/iZWbLVvpCi",
-    "size": 126505635,
-    "sha256": "7d2e76d220fdfb8a24d46a4b3c9cb92a3e75684c1cd19d82fa404a0c6fb0830e"
+    "url": "https://aka.doubaocdn.com/s/V8kW4Wlcvb",
+    "size": 126515722,
+    "sha256": "203c4781dcbf75b465b8f87d191a201e81669de0c9b20705f1e9999613e27b71"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/HMVQqKwk39",
-    "size": 7201973,
-    "sha256": "7b66e4d82da286bb1dc98a68498c02575d540d365f4e19b3afda1f0bf6e2ecb"
+    "url": "https://aka.doubaocdn.com/s/YNor3TSgA3",
+    "size": 7211793,
+    "sha256": "44cad443ae6165aaf55f05b4bc4d4fffe1ee7531e4ee3886a4e81115a97068ad"
   },
   "notes": [
-    "新增托盘常驻：关窗可最小化到托盘，托盘单/双击恢复，右键菜单可直接开新标签或退出",
-    "下载进行中关窗会先问一次：留在托盘继续下，还是退出并中断下载",
-    "可设为系统默认浏览器，http/https/.htm/.html 都走 Cove（Windows 设置页一键登记）",
-    "记住窗口尺寸与位置，副屏断开也不会跑到屏幕外；拆出的小窗同样记忆",
-    "拼写检查开关进入系统设置，中英双语词典即时生效",
-    "网页全屏自动收起顶栏与标签栏，Esc 退出；视频右键支持画中画播放"
+    "每站点缩放：Ctrl +/-、Ctrl+滚轮、触控板捏合都只调当前网站，地址栏徽标一键回 100%，可在设置里关掉",
+    "工具栏媒体面板：网页一开播就出现，支持播放/暂停、前后 10 秒、静音、画中画，并接入系统媒体键与 SMTC",
+    "扩展权限清单：功能权限中文化并给敏感项橙色标记，站点访问逐条列出（MV2/MV3 与内容脚本都能识别）",
+    "触控板手势：双指横滑前进/后退、捏合缩放，遇到横向滚动区不会误触，可分别关闭",
+    "键盘与无障碍：标签具备 tablist/tab 语义，Enter/空格激活、左右键切换、Delete 关闭，分组头也能键盘操作",
+    "界面语言：简体中文 / English 切换，顶栏按钮、右键菜单、设置导航与页面标题跟着变（正文仍中文）",
+    "修复：网页导航后标签网址未回写导致地址栏、站点缩放与权限面板失准；扩展页首次打开列表空白；后台误抢系统媒体键；地址栏失焦不还原；开机最小化闪现；主会话拼写词典未生效"
   ]
 }

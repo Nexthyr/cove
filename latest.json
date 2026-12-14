@@ -1,16 +1,16 @@
 {
-  "version": "0.25.0",
+  "version": "0.25.1",
   "date": "2026-12-14",
   "notes": [
-    "顶栏改成三行三组：标签 / 导航与地址 / 工具，不再挤在一行；工具区左右分组，常用页内动作在左，AI、个人资料、设置、菜单在右。",
+    "顶栏改成三行三组：标签 / 导航与地址 / 工具，不再挤在一行；工具区左右分组，页内动作在左，AI、个人资料、设置、菜单在右。",
     "网页右键菜单精简为 Chrome 式短菜单：空白处 8 项 + 更多操作；选中文字、链接、图片、视频只显示对应项。",
     "哔哩哔哩等站点自己拦右键时，完整保留站点原生菜单，不再被 Cove 菜单盖住。",
-    "点击网页、滚动页面或按 Esc 会自动收起右键菜单和选中浮条，菜单不会一直挂住。",
-    "选中文字浮条重做：同步抓取选区，B 站清选区后也能出现；贴在选区下方，不再盖住选中的文字；切换标签或换页自动收起。",
-    "右键复制选中文字改为直接写剪贴板，点菜单后网页失焦也不会复制失败。"
+    "点击网页、滚动页面或按 Esc 会自动收起右键菜单和选中浮条；选中文字浮条同步抓选区、贴在选区下方，换标签或换页自动消失。",
+    "右键复制选中文字直接写剪贴板，点菜单后网页失焦也不会复制失败。",
+    "修正三行顶栏后的加载条、工作区菜单、下载提示、缩放提示与冻结角标位置，不再压在新顶栏上。"
   ],
-  "setup": { "url": "https://aka.doubaocdn.com/s/TxNtZP6vIx", "size": 90082294, "sha256": "db388c40e3a80ed73820aada716c780d250d85fdf4217847bbc6ffd6a58c02a6" },
-  "portable": { "url": "https://aka.doubaocdn.com/s/Cqt0S47t5c", "size": 89767677, "sha256": "b185daeba4ca08685aa1f52b7a71ca37a7455ce37a681a61418f1482c1d10bc1" },
-  "full": { "url": "https://aka.doubaocdn.com/s/n6MHneeutC", "size": 126518872, "sha256": "67b4eee2cbe78cc65e2d1e48e92c5049e371cc0c5fc6420c28e2eff720469bdb" },
-  "src": { "url": "https://aka.doubaocdn.com/s/UQ8VK3HK33", "size": 7214618, "sha256": "182f8b79d1d7bcde5b02cb4599783330edddef862f0e9901bbdd2ca5f367daa3" }
+  "setup": { "url": "https://aka.doubaocdn.com/s/YuDG9wk1s3", "size": 90081960, "sha256": "61f23985aaed9768643bf48150392c3aaabf2e0a6ee011242b09c46dd38da7cf" },
+  "portable": { "url": "https://aka.doubaocdn.com/s/BmTKUELJLU", "size": 89767338, "sha256": "2ef630de739b899e408ed4ba6f19f5e380a8fa21c6624077511933e39d7a1275" },
+  "full": { "url": "https://aka.doubaocdn.com/s/BBBugempa3", "size": 126518941, "sha256": "6fac528afc28de46f04ee365a45cc7b9b8be0154a94826b136d8dc9ba6e60ee4" },
+  "src": { "url": "https://aka.doubaocdn.com/s/YBfTBIzg3r", "size": 7500939, "sha256": "4d39a86ed355374faa1d4e3133fd946c7ab781be4460e7994134d8cc5c0da572" }
 }

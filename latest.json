@@ -8,8 +8,35 @@
     "选中文字浮条改成实底白，压在正文上不透字；阅读模式整体下移到书签栏以下。",
     "修正 0.25.1 加载条、工作区菜单、下载提示与冻结角标在 86px 新顶栏下的位置。"
   ],
-  "setup": { "url": "https://aka.doubaocdn.com/s/jv8sDqUVmd", "size": 90075103, "sha256": "458289abc362f96a41cdc5054e38a1548a5f99cf34366350dde4195abf2db71d" },
-  "portable": { "url": "https://aka.doubaocdn.com/s/y2P83ZCZc0", "size": 89813940, "sha256": "74a78ccc7ab4c979e6a107ad7076666737ab73adfbf88baca7537b0a5e39659f" },
-  "full": { "url": "https://aka.doubaocdn.com/s/4vwngbWYL5", "size": 126577331, "sha256": "d03ed0cd8ce4425c0a08b7780dc22c281f17c5c0157a3ce5d1b2d0828dd4bdf8" },
-  "src": { "url": "https://aka.doubaocdn.com/s/a7ruAPY6vC", "size": 7503266, "sha256": "b69cdb100aefa8c412bdf87eaf69375f988976b393eaaed2d5ed080f1b3eac62" }
+  "setup": {
+    "url": "https://aka.doubaocdn.com/s/jv8sDqUVmd",
+    "size": 90075103,
+    "sha256": "458289abc362f96a41cdc5054e38a1548a5f99cf34366350dde4195abf2db71d"
+  },
+  "portable": {
+    "url": "https://aka.doubaocdn.com/s/y2P83ZCZc0",
+    "size": 89813940,
+    "sha256": "74a78ccc7ab4c979e6a107ad7076666737ab73adfbf88baca7537b0a5e39659f"
+  },
+  "full": {
+    "url": "https://aka.doubaocdn.com/s/4vwngbWYL5",
+    "size": 126577331,
+    "sha256": "d03ed0cd8ce4425c0a08b7780dc22c281f17c5c0157a3ce5d1b2d0828dd4bdf8"
+  },
+  "src": {
+    "url": "https://aka.doubaocdn.com/s/a7ruAPY6vC",
+    "size": 7503266,
+    "sha256": "b69cdb100aefa8c412bdf87eaf69375f988976b393eaaed2d5ed080f1b3eac62"
+  },
+  "url": "https://aka.doubaocdn.com/s/jv8sDqUVmd",
+  "sha256": "458289abc362f96a41cdc5054e38a1548a5f99cf34366350dde4195abf2db71d",
+  "size": 90075103,
+  "pub_date": "2026-12-15T12:00:00+00:00",
+  "platforms": {
+    "win": {
+      "url": "https://aka.doubaocdn.com/s/jv8sDqUVmd",
+      "sha256": "458289abc362f96a41cdc5054e38a1548a5f99cf34366350dde4195abf2db71d",
+      "size": 90075103
+    }
+  }
 }

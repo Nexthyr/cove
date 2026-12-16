@@ -1,42 +1,42 @@
 {
-  "version": "0.25.2",
-  "date": "2026-12-15",
+  "version": "0.25.3",
+  "date": "2026-12-16",
   "notes": [
-    "顶栏改成真正的三行：标签页 / 地址栏与工具栏合并 / 书签栏，地址栏缩短，工具按钮贴在地址栏右侧。",
-    "网页右键菜单恢复 Chrome 式图标列与 32px 行距，标签右键仍保持纯文字。",
-    "展开「更多操作」后菜单只在网页区域内展开，不盖标签、地址和书签；滚动通知加 150ms 去抖。",
-    "选中文字浮条改成实底白，压在正文上不透字；阅读模式整体下移到书签栏以下。",
-    "修正 0.25.1 加载条、工作区菜单、下载提示与冻结角标在 86px 新顶栏下的位置。"
+    "标签栏右键修正：空白区域也能弹 Chrome 式菜单，不再需要连按两次；标签菜单重排为 9 项常用项 + 更多操作，去掉杂乱的“内存/布局/关闭/分组”小标题。",
+    "右键标签时不再残留悬停标题卡；菜单改为 246px、32px 行高、6px 行圆角，位置紧贴鼠标。",
+    "Ctrl+W 防误关：最后一个标签和固定标签要在 2.4 秒内按两次才关闭；右键菜单开着时第一次只收菜单。",
+    "修掉两个重复的 #loadBar 进度条；加载条只跟随当前标签，最多亮 9 秒，不会永久挂在顶上。",
+    "版本号显示、关于页、菜单页脚统一更新为 0.25.3。"
   ],
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/jv8sDqUVmd",
-    "size": 90075103,
-    "sha256": "458289abc362f96a41cdc5054e38a1548a5f99cf34366350dde4195abf2db71d"
+    "url": "https://aka.doubaocdn.com/s/bgqQbbdXVW",
+    "size": 90076777,
+    "sha256": "cd4ff2200a90e28712e344c2ca479aacf11947ebe4794991bd53e6e774fece57"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/y2P83ZCZc0",
-    "size": 89813940,
-    "sha256": "74a78ccc7ab4c979e6a107ad7076666737ab73adfbf88baca7537b0a5e39659f"
+    "url": "https://aka.doubaocdn.com/s/NXd7Mhg2Vg",
+    "size": 89815602,
+    "sha256": "66a65991e981e8fde7bf5935f2541795f97e2d662e4b7e8000ea245c0fb9ab0e"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/4vwngbWYL5",
-    "size": 126577331,
-    "sha256": "d03ed0cd8ce4425c0a08b7780dc22c281f17c5c0157a3ce5d1b2d0828dd4bdf8"
+    "url": "https://aka.doubaocdn.com/s/AwreVyO9cr",
+    "size": 126578528,
+    "sha256": "f0fa781ac8cb4436090546e1b3308a09ee7d65b37cb91e1dbdea867803f66f93"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/a7ruAPY6vC",
-    "size": 7503266,
-    "sha256": "b69cdb100aefa8c412bdf87eaf69375f988976b393eaaed2d5ed080f1b3eac62"
+    "url": "https://aka.doubaocdn.com/s/0n0VJe2IkI",
+    "size": 7503932,
+    "sha256": "f368089ce7323d54b7f320bd7a7c1a2537b8827f79079955c1a748c278380f6d"
   },
-  "url": "https://aka.doubaocdn.com/s/jv8sDqUVmd",
-  "sha256": "458289abc362f96a41cdc5054e38a1548a5f99cf34366350dde4195abf2db71d",
-  "size": 90075103,
-  "pub_date": "2026-12-15T12:00:00+00:00",
+  "url": "https://aka.doubaocdn.com/s/bgqQbbdXVW",
+  "sha256": "cd4ff2200a90e28712e344c2ca479aacf11947ebe4794991bd53e6e774fece57",
+  "size": 90076777,
+  "pub_date": "2026-12-16T10:40:00+00:00",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/jv8sDqUVmd",
-      "sha256": "458289abc362f96a41cdc5054e38a1548a5f99cf34366350dde4195abf2db71d",
-      "size": 90075103
+      "url": "https://aka.doubaocdn.com/s/bgqQbbdXVW",
+      "sha256": "cd4ff2200a90e28712e344c2ca479aacf11947ebe4794991bd53e6e774fece57",
+      "size": 90076777
     }
   }
 }

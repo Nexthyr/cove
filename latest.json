@@ -9,34 +9,34 @@
     "版本号、关于页、菜单页脚统一更新为 0.25.4。"
   ],
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/JHv1qCQgjK",
-    "size": 90075233,
-    "sha256": "68fc76c801d053452fc1e87a3532d43828f02a7e42fb9415a4db6170b6f8ba02"
+    "url": "https://aka.doubaocdn.com/s/cH235aZgfN",
+    "size": 90075428,
+    "sha256": "c85ded87fe547c8d62e8a29d677712881054998719ea7ce865aae17c848a2624"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/Sf0QlwJDf9",
-    "size": 89813998,
-    "sha256": "22724f0705ee9a71a8f819667ba98810ced11d1473028b6f8f0c23e815687dbb"
+    "url": "https://aka.doubaocdn.com/s/n9mxtvzslM",
+    "size": 89814202,
+    "sha256": "ea38666ccdd5c0ddf6e388733bb2aa18be174ab931600016865358f04905a19d"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/iuB8VVAogB",
-    "size": 126579753,
-    "sha256": "512e4750447ec24e08cda6085e89eb162dc15a7aafba7032ae5074b22e918289"
+    "url": "https://aka.doubaocdn.com/s/FeAiXU8cTD",
+    "size": 126579795,
+    "sha256": "0f2ce1ca9452d15442f91bfe69e73f718869e20971a941fb2733181a784b8a92"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/zMD344zirA",
-    "size": 7504127,
-    "sha256": "6643a8459b6b069ea41dcba32e947c1b5329c8202a322ccdded466721552b2ac"
+    "url": "https://aka.doubaocdn.com/s/K4qSryGZSJ",
+    "size": 7504207,
+    "sha256": "e5d2b01734e91fccbc471df0c6bad14070d3e7a522c43491ac973b3ed0e11461"
   },
-  "url": "https://aka.doubaocdn.com/s/JHv1qCQgjK",
-  "sha256": "68fc76c801d053452fc1e87a3532d43828f02a7e42fb9415a4db6170b6f8ba02",
-  "size": 90075233,
+  "url": "https://aka.doubaocdn.com/s/cH235aZgfN",
+  "sha256": "c85ded87fe547c8d62e8a29d677712881054998719ea7ce865aae17c848a2624",
+  "size": 90075428,
   "pub_date": "2026-12-17T11:00:00+00:00",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/JHv1qCQgjK",
-      "sha256": "68fc76c801d053452fc1e87a3532d43828f02a7e42fb9415a4db6170b6f8ba02",
-      "size": 90075233
+      "url": "https://aka.doubaocdn.com/s/cH235aZgfN",
+      "sha256": "c85ded87fe547c8d62e8a29d677712881054998719ea7ce865aae17c848a2624",
+      "size": 90075428
     }
   }
 }

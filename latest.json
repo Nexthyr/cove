@@ -9,34 +9,35 @@
     "版本号、关于页、菜单页脚统一更新为 0.25.4。"
   ],
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/cH235aZgfN",
-    "size": 90075428,
-    "sha256": "c85ded87fe547c8d62e8a29d677712881054998719ea7ce865aae17c848a2624"
+    "url": "https://aka.doubaocdn.com/s/WGJ2dgDC0D",
+    "size": 90075595,
+    "sha256": "5f0a4d34ed2e3157805620549e467f1ac58eed0d6ae33f9f5b2f82f68b1d9ed1"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/n9mxtvzslM",
-    "size": 89814202,
-    "sha256": "ea38666ccdd5c0ddf6e388733bb2aa18be174ab931600016865358f04905a19d"
+    "url": "https://aka.doubaocdn.com/s/zMR57CYEdT",
+    "size": 89814367,
+    "sha256": "fbfda04de8ac10346bcfcc09fdc240e7e1c5465b07d3e91da1a5f7e9d76c3b0a"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/FeAiXU8cTD",
-    "size": 126579795,
-    "sha256": "0f2ce1ca9452d15442f91bfe69e73f718869e20971a941fb2733181a784b8a92"
+    "url": "https://aka.doubaocdn.com/s/gq9oLxzoOP",
+    "size": 126579963,
+    "sha256": "6d909c8c4047fed4e3db5e3081ebe551c85680d7024fd9ea715e198e9ca0e4f7"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/K4qSryGZSJ",
-    "size": 7504207,
-    "sha256": "e5d2b01734e91fccbc471df0c6bad14070d3e7a522c43491ac973b3ed0e11461"
+    "url": "https://aka.doubaocdn.com/s/iZUwUYkXXS",
+    "size": 7504355,
+    "sha256": "16f2ad8e054dc8496a28634dfe97b0b2a1c160412c6e24107ca5868b8116649e"
   },
-  "url": "https://aka.doubaocdn.com/s/cH235aZgfN",
-  "sha256": "c85ded87fe547c8d62e8a29d677712881054998719ea7ce865aae17c848a2624",
-  "size": 90075428,
-  "pub_date": "2026-12-17T11:00:00+00:00",
+  "url": "https://aka.doubaocdn.com/s/WGJ2dgDC0D",
+  "sha256": "5f0a4d34ed2e3157805620549e467f1ac58eed0d6ae33f9f5b2f82f68b1d9ed1",
+  "size": 90075595,
+  "pub_date": "2026-12-17T11:12:00+00:00",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/cH235aZgfN",
-      "sha256": "c85ded87fe547c8d62e8a29d677712881054998719ea7ce865aae17c848a2624",
-      "size": 90075428
+      "url": "https://aka.doubaocdn.com/s/WGJ2dgDC0D",
+      "sha256": "5f0a4d34ed2e3157805620549e467f1ac58eed0d6ae33f9f5b2f82f68b1d9ed1",
+      "size": 90075595
     }
-  }
+  },
+  "build": 3
 }

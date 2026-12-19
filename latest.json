@@ -1,42 +1,43 @@
 {
-  "version": "0.25.5",
+  "version": "0.25.6",
   "date": "2026-12-19",
   "notes": [
-    "新标签页磁贴图标居中：以前图标被两条互相打架的定位规则推到左上偏 2px，现在统一用 50% + translate 精确居中。",
-    "修掉「打开一个页面冒出两个标签」：主进程给界面发消息时主窗口被算了两次，一个 target=_blank 链接会开两个标签；现在按 webContents 去重，网页里按 Ctrl+W 也只会关一个。",
-    "右键菜单「更多操作」展开不再乱跳：菜单位置只在打开时算一次并钉住，展开就顺着原顶边往下长，放不下内部滚动。",
-    "右键位置靠近窗口底部时整块翻到指针上方完整显示，不再只露几行、下面被切掉。",
-    "版本号统一更新为 0.25.5。"
+    "固定标签每次都记得：关闭时的会话单独存一份 lastSess，固定标签开机自动回到最前面，和启动方式无关。",
+    "新增设置项「记住固定标签」（默认开），在 设置 → 启动 里可以关。",
+    "预连接改成 Chromium 原生 preconnect：只握手不下首页；开机预热固定标签与常用磁贴，悬停即握手。",
+    "搜索下拉乱码修掉：百度建议接口偶尔按 GBK 回，现在会识别并重解。",
+    "新标签页视觉重做：大标题问候、玻璃搜索框、磁贴跟随光标的高光；设置页卡片更轻。",
+    "版本号统一更新为 0.25.6。"
   ],
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/Zm8wZ4qrjA",
-    "size": 90078002,
-    "sha256": "7228bdc38d629052b6d05968b5724da7a5cda2a748cf8ad858dc61f48675bbd4"
+    "url": "https://aka.doubaocdn.com/s/uT5fHd8wNR",
+    "size": 90078532,
+    "sha256": "4a513f9807461f4ccdd8ba501b637374e80b8a87e0a46657ca2ce3d16342f8a1"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/XckyTQZ20w",
-    "size": 89816758,
-    "sha256": "6e141ece8bb8a7fd901d810f68f2f5bafdae1adc7ef8a79ffc9ecafc8700c93d"
+    "url": "https://aka.doubaocdn.com/s/u2I2VCiVuH",
+    "size": 89817284,
+    "sha256": "ae9e46ac3623e5e11dba7682fbb8527fc3ab46ae983d781bb8cdf659f45d1f02"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/tWWUdMthzM",
-    "size": 126579921,
-    "sha256": "2c61ec5f6904ea8ac707ef89d0c499319e4f54ffbcf218f1dc173775971c43f0"
+    "url": "https://aka.doubaocdn.com/s/LUry8E9odG",
+    "size": 126581320,
+    "sha256": "0ef3f5f042e3328e880c798fa1bc1a9764d9884b6f61576cebdb06096883ac77"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/CmVP2UnxIg",
-    "size": 7504935,
-    "sha256": "d561d20d4175ae92d9bb9753fc8984d9bdde446ea49e489e94b9fc8c6a4011b8"
+    "url": "https://aka.doubaocdn.com/s/buB6LXzqCL",
+    "size": 7507564,
+    "sha256": "30712a84700013673dd6c3ebd01e73e9ba889e92e1d83bb84913eaf12f30a5ec"
   },
-  "url": "https://aka.doubaocdn.com/s/Zm8wZ4qrjA",
-  "sha256": "7228bdc38d629052b6d05968b5724da7a5cda2a748cf8ad858dc61f48675bbd4",
-  "size": 90078002,
-  "pub_date": "2026-12-19T02:40:00+00:00",
+  "url": "https://aka.doubaocdn.com/s/uT5fHd8wNR",
+  "sha256": "4a513f9807461f4ccdd8ba501b637374e80b8a87e0a46657ca2ce3d16342f8a1",
+  "size": 90078532,
+  "pub_date": "2026-12-19T06:20:00+00:00",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/Zm8wZ4qrjA",
-      "sha256": "7228bdc38d629052b6d05968b5724da7a5cda2a748cf8ad858dc61f48675bbd4",
-      "size": 90078002
+      "url": "https://aka.doubaocdn.com/s/uT5fHd8wNR",
+      "sha256": "4a513f9807461f4ccdd8ba501b637374e80b8a87e0a46657ca2ce3d16342f8a1",
+      "size": 90078532
     }
   },
   "build": 1

@@ -23,5 +23,15 @@
     "url": "https://aka.doubaocdn.com/s/lux4qaO72G",
     "size": 7512300,
     "sha256": "8b330d82cb4088028318b7cfb66dd9642586648e7e9e7de07cf5c6fb2621e487"
+  },
+  "url": "https://aka.doubaocdn.com/s/uW8aVa2LS8",
+  "size": 90081305,
+  "sha256": "1b68ecbf8ad09562c1993044f861c1a298aee8466f0b564e348e5a112e17877a",
+  "platforms": {
+    "win": {
+      "url": "https://aka.doubaocdn.com/s/uW8aVa2LS8",
+      "sha256": "1b68ecbf8ad09562c1993044f861c1a298aee8466f0b564e348e5a112e17877a",
+      "size": 90081305
+    }
   }
 }

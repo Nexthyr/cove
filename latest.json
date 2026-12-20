@@ -1,44 +1,27 @@
 {
-  "version": "0.25.6",
-  "date": "2026-12-19",
-  "notes": [
-    "固定标签每次都记得：关闭时的会话单独存一份 lastSess，固定标签开机自动回到最前面，和启动方式无关。",
-    "新增设置项「记住固定标签」（默认开），在 设置 → 启动 里可以关。",
-    "预连接改成 Chromium 原生 preconnect：只握手不下首页；开机预热固定标签与常用磁贴，悬停即握手。",
-    "搜索下拉乱码修掉：百度建议接口偶尔按 GBK 回，现在会识别并重解。",
-    "新标签页视觉重做：大标题问候、玻璃搜索框、磁贴跟随光标的高光；设置页卡片更轻。",
-    "版本号统一更新为 0.25.6。"
-  ],
+  "version": "0.25.9",
+  "date": "2026-12-20",
+  "pub_date": "2026-12-20T16:20:00+08:00",
+  "build": 202512201620,
+  "notes": "固定标签防误关：Ctrl+W、中键、叉号、关闭其他/右侧都跳过固定标签，只能右键关闭；新增开关「固定标签防误关」。AI 入口从渐变光球胶囊改成同色系描边芯片；工具栏图标统一 1.8 描边，去掉放大与彩色投影。",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/uT5fHd8wNR",
-    "size": 90078532,
-    "sha256": "4a513f9807461f4ccdd8ba501b637374e80b8a87e0a46657ca2ce3d16342f8a1"
+    "url": "https://aka.doubaocdn.com/s/uW8aVa2LS8",
+    "size": 90081305,
+    "sha256": "1b68ecbf8ad09562c1993044f861c1a298aee8466f0b564e348e5a112e17877a"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/u2I2VCiVuH",
-    "size": 89817284,
-    "sha256": "ae9e46ac3623e5e11dba7682fbb8527fc3ab46ae983d781bb8cdf659f45d1f02"
+    "url": "https://aka.doubaocdn.com/s/rZ88mJKzmB",
+    "size": 89820086,
+    "sha256": "46949a2e10b55cfebf9e1fa7deb39229f5bcbbf6a96cba784f4f3cdac7d8741c"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/LUry8E9odG",
-    "size": 126581320,
-    "sha256": "0ef3f5f042e3328e880c798fa1bc1a9764d9884b6f61576cebdb06096883ac77"
+    "url": "https://aka.doubaocdn.com/s/AZYxyasLvr",
+    "size": 126584928,
+    "sha256": "342b6f60f5987202550ce1490963ba6823488f8511438685cc96555d7edfb72c"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/buB6LXzqCL",
-    "size": 7507564,
-    "sha256": "30712a84700013673dd6c3ebd01e73e9ba889e92e1d83bb84913eaf12f30a5ec"
-  },
-  "url": "https://aka.doubaocdn.com/s/uT5fHd8wNR",
-  "sha256": "4a513f9807461f4ccdd8ba501b637374e80b8a87e0a46657ca2ce3d16342f8a1",
-  "size": 90078532,
-  "pub_date": "2026-12-19T06:20:00+00:00",
-  "platforms": {
-    "win": {
-      "url": "https://aka.doubaocdn.com/s/uT5fHd8wNR",
-      "sha256": "4a513f9807461f4ccdd8ba501b637374e80b8a87e0a46657ca2ce3d16342f8a1",
-      "size": 90078532
-    }
-  },
-  "build": 1
+    "url": "https://aka.doubaocdn.com/s/lux4qaO72G",
+    "size": 7512300,
+    "sha256": "8b330d82cb4088028318b7cfb66dd9642586648e7e9e7de07cf5c6fb2621e487"
+  }
 }

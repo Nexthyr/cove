@@ -1,37 +1,37 @@
 {
-  "version": "0.25.9",
-  "date": "2026-12-20",
-  "pub_date": "2026-12-20T16:20:00+08:00",
-  "build": 202512201620,
-  "notes": "固定标签防误关：Ctrl+W、中键、叉号、关闭其他/右侧都跳过固定标签，只能右键关闭；新增开关「固定标签防误关」。AI 入口从渐变光球胶囊改成同色系描边芯片；工具栏图标统一 1.8 描边，去掉放大与彩色投影。",
+  "version": "0.26.0",
+  "date": "2026-12-21",
+  "pub_date": "2026-12-21T11:10:00Z",
+  "build": 2600,
+  "notes": "全屏终于像 Chrome：F11 后标签栏/地址栏/书签栏/第二层标签/悬浮面板全部收走，网页真正铺满，底部提示「按 Esc 或 F11 退出全屏」，焦点在网页里按 Esc 也能退。右上角关闭键修好：之前通用 hover 的 !important 把红底压掉了，现在扫到右上角就是 Chrome 的红底白叉，按一下就关；另加 48×40 热区兜底系统缩放边框吃掉的那几像素。去掉激活标签下面那条蓝线。",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/uW8aVa2LS8",
-    "size": 90081305,
-    "sha256": "1b68ecbf8ad09562c1993044f861c1a298aee8466f0b564e348e5a112e17877a"
+    "url": "https://aka.doubaocdn.com/s/cSdUOir46Z",
+    "size": 90082979,
+    "sha256": "d9ba9631905f0d381639632e66f733884b87609e71017b97921316bdffa6f427"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/rZ88mJKzmB",
-    "size": 89820086,
-    "sha256": "46949a2e10b55cfebf9e1fa7deb39229f5bcbbf6a96cba784f4f3cdac7d8741c"
+    "url": "https://aka.doubaocdn.com/s/bxCy62aEUU",
+    "size": 89821762,
+    "sha256": "b676df53c9bd5fa1bc7036b721b12cf35864a955d535f3261607bd79260443ed"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/AZYxyasLvr",
-    "size": 126584928,
-    "sha256": "342b6f60f5987202550ce1490963ba6823488f8511438685cc96555d7edfb72c"
+    "url": "https://aka.doubaocdn.com/s/VZ4zhpMngO",
+    "size": 126586667,
+    "sha256": "f957ae1e20546834c7d14ce8404e8c3362963a4b13dcc9ee270817d2c8449f1e"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/lux4qaO72G",
-    "size": 7512300,
-    "sha256": "8b330d82cb4088028318b7cfb66dd9642586648e7e9e7de07cf5c6fb2621e487"
+    "url": "https://aka.doubaocdn.com/s/XsKPItqWDL",
+    "size": 7191410,
+    "sha256": "a6af97853fa27cc4b367c7f38ff6c5789192854fb4051b1d0e7928fc9cb642b7"
   },
-  "url": "https://aka.doubaocdn.com/s/uW8aVa2LS8",
-  "size": 90081305,
-  "sha256": "1b68ecbf8ad09562c1993044f861c1a298aee8466f0b564e348e5a112e17877a",
+  "url": "https://aka.doubaocdn.com/s/cSdUOir46Z",
+  "size": 90082979,
+  "sha256": "d9ba9631905f0d381639632e66f733884b87609e71017b97921316bdffa6f427",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/uW8aVa2LS8",
-      "sha256": "1b68ecbf8ad09562c1993044f861c1a298aee8466f0b564e348e5a112e17877a",
-      "size": 90081305
+      "url": "https://aka.doubaocdn.com/s/cSdUOir46Z",
+      "sha256": "d9ba9631905f0d381639632e66f733884b87609e71017b97921316bdffa6f427",
+      "size": 90082979
     }
   }
 }

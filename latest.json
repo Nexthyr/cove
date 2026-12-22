@@ -1,37 +1,37 @@
 {
-  "version": "0.27.2",
+  "version": "0.27.3",
   "date": "2026-12-22",
-  "pub_date": "2026-12-22T05:05:00Z",
-  "build": 2720,
-  "notes": "标签回到你选的那一版：激活标签是一块从标签条一直连到工具栏的白色圆角块，其余标签压在略深的标签条上，之间一根细竖线。设置从 18 个散项收成 6 个板块：外观、使用习惯、隐私与安全、数据与同步、系统与网络、AI 与扩展（加一个关于）。每个板块里再分小节，小节之间有分隔线和标题，右边的列表只显示当前板块，不再一屏塞二十几个开关。左侧导航和搜索框固定不动，只有右栏滚动。旧的分区跳转（比如密码管理提示里那句「打开安全设置」）全部照旧可用，会落到所属板块并滚到对应小节。按钮统一：普通按钮、分段选择、主按钮统一成 31px 高、8px 圆角、1px 细框，悬停亮一档、按下压暗一档；去掉了设置行里按钮往上飘 1px 加投影的老效果。",
+  "pub_date": "2026-12-22T11:10:00Z",
+  "build": 2730,
+  "notes": "修好固定标签的图标显示：0.27.2 把标签上的 ✕ 改成常显时，规则盖掉了「固定标签不显示 ✕」，36px 宽的固定标签格里图标和叉挤在一起，看起来像图标错位。现在固定标签只露网站本身那一个图标、居中显示，悬停也不会冒出叉；关闭只能走标签右键菜单（和上一版一致）。",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/fgM7YzVMql",
-    "size": 90086267,
-    "sha256": "f8b9b09f40f55d26ff643e39a52a4bd488e28049b43756552516ee70daded4ee"
+    "url": "https://aka.doubaocdn.com/s/fineNKPSF6",
+    "size": 90086387,
+    "sha256": "705c49b93423a3ddd1554017ea3bbcb64870502c5679a9c9f67536b1d74264f7"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/VQUoypqdBe",
-    "size": 89825022,
-    "sha256": "461cb798a1d7bfe7e335384b7fad3f2d54f788a4cf24ab1bda1cce3cfbd5c673"
+    "url": "https://aka.doubaocdn.com/s/hYhnCWTDmK",
+    "size": 89825158,
+    "sha256": "36a4bf4d747929e4f07a77f8bc97b3588a3fb38e3462b449fb80d1f551c74f0e"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/Xywx8uUAUW",
-    "size": 309737140,
-    "sha256": "2e29db1ed22704dece48375da3849abafeed62e5e49453b91a51bbbc3572268f"
+    "url": "https://aka.doubaocdn.com/s/mCQK93NCsO",
+    "size": 309737449,
+    "sha256": "2b6bdfe14217cd373a0d6322cdad58bcbb6090092c126eed2bf2faa68f54b88f"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/hJCLmGkEUz",
-    "size": 7493356,
-    "sha256": "4e9da5e01343f34e5acb28c86f2ad6474d7894105c3544ff1c7fae74c48338cb"
+    "url": "https://aka.doubaocdn.com/s/U3vKyPX3Yb",
+    "size": 7493432,
+    "sha256": "2b236a0b481734623bae04950d350f1a9bd8986a179577223dbebef5c069834c"
   },
-  "url": "https://aka.doubaocdn.com/s/fgM7YzVMql",
-  "size": 90086267,
-  "sha256": "f8b9b09f40f55d26ff643e39a52a4bd488e28049b43756552516ee70daded4ee",
+  "url": "https://aka.doubaocdn.com/s/fineNKPSF6",
+  "size": 90086387,
+  "sha256": "705c49b93423a3ddd1554017ea3bbcb64870502c5679a9c9f67536b1d74264f7",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/fgM7YzVMql",
-      "sha256": "f8b9b09f40f55d26ff643e39a52a4bd488e28049b43756552516ee70daded4ee",
-      "size": 90086267
+      "url": "https://aka.doubaocdn.com/s/fineNKPSF6",
+      "sha256": "705c49b93423a3ddd1554017ea3bbcb64870502c5679a9c9f67536b1d74264f7",
+      "size": 90086387
     }
   }
 }

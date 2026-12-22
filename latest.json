@@ -1,37 +1,37 @@
 {
-  "version": "0.26.0",
-  "date": "2026-12-21",
-  "pub_date": "2026-12-21T11:10:00Z",
-  "build": 2600,
-  "notes": "全屏终于像 Chrome：F11 后标签栏/地址栏/书签栏/第二层标签/悬浮面板全部收走，网页真正铺满，底部提示「按 Esc 或 F11 退出全屏」，焦点在网页里按 Esc 也能退。右上角关闭键修好：之前通用 hover 的 !important 把红底压掉了，现在扫到右上角就是 Chrome 的红底白叉，按一下就关；另加 48×40 热区兜底系统缩放边框吃掉的那几像素。去掉激活标签下面那条蓝线。",
+  "version": "0.27.0",
+  "date": "2026-12-22",
+  "pub_date": "2026-12-22T04:45:00Z",
+  "build": 2700,
+  "notes": "标签终于像 Chrome：标签条改成书架形——条底比工具栏略深，激活标签是连接工具栏的白色圆角块，非激活标签悬停才浮起浅底，标签之间细竖线在激活与悬停处自动让位。每个标签右边常显淡色 ✕（悬停变浓），静音喇叭只在需要时出现，空图标不再带灰底。点标签偶尔不切换的两个根因都修了：以前点标签要先抓一张缩略图、最多等 320ms 才切，重页面就等满；以前任何标题/图标变化都会把整排标签 DOM 重建，按下与松开落在不同节点上，浏览器干脆不发 click。现在切换立即生效、缩略图后台补拍，标签节点原地更新不重建，还加了指针级兜底（按下记 id，松手按 id 激活）。点击反馈加强：图标、书签、地址栏胶囊的悬停与按下改成更明显的底色，键盘 Tab 有 focus 环；AI 入口去掉常驻描边，和普通图标一样只靠悬停底色。卡顿来源减少：激活标签缩略图定时器从 8 秒放宽到 15 秒并在网页加载中跳过，B 站这类重页面不再被定时截图拖住。",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/cSdUOir46Z",
-    "size": 90082979,
-    "sha256": "d9ba9631905f0d381639632e66f733884b87609e71017b97921316bdffa6f427"
+    "url": "https://aka.doubaocdn.com/s/pZHA3Id9DM",
+    "size": 90085695,
+    "sha256": "3eb6dcbce74ed263bd9a12783bfd3ef03d359e862c0c3f569a3449f94d118bfa"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/bxCy62aEUU",
-    "size": 89821762,
-    "sha256": "b676df53c9bd5fa1bc7036b721b12cf35864a955d535f3261607bd79260443ed"
+    "url": "https://aka.doubaocdn.com/s/GAVoVhheh8",
+    "size": 89824464,
+    "sha256": "7a553f07c615f665a3bba44d6eda76fb0dec2a32f9ef10234f708d1120dcea1c"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/VZ4zhpMngO",
-    "size": 126586667,
-    "sha256": "f957ae1e20546834c7d14ce8404e8c3362963a4b13dcc9ee270817d2c8449f1e"
+    "url": "https://aka.doubaocdn.com/s/L0IhhOefEh",
+    "size": 309727569,
+    "sha256": "3439ef914a3815646f6737a052e1949b8d12bb5ecadbfc5389ec057a86629b4f"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/XsKPItqWDL",
-    "size": 7191410,
-    "sha256": "a6af97853fa27cc4b367c7f38ff6c5789192854fb4051b1d0e7928fc9cb642b7"
+    "url": "https://aka.doubaocdn.com/s/M8UVtUEHYN",
+    "size": 7490463,
+    "sha256": "09a739e5772f7b3c95cc217e8c3c465793fcd5b9d38da2a62e550f36d9527cd9"
   },
-  "url": "https://aka.doubaocdn.com/s/cSdUOir46Z",
-  "size": 90082979,
-  "sha256": "d9ba9631905f0d381639632e66f733884b87609e71017b97921316bdffa6f427",
+  "url": "https://aka.doubaocdn.com/s/pZHA3Id9DM",
+  "size": 90085695,
+  "sha256": "3eb6dcbce74ed263bd9a12783bfd3ef03d359e862c0c3f569a3449f94d118bfa",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/cSdUOir46Z",
-      "sha256": "d9ba9631905f0d381639632e66f733884b87609e71017b97921316bdffa6f427",
-      "size": 90082979
+      "url": "https://aka.doubaocdn.com/s/pZHA3Id9DM",
+      "sha256": "3eb6dcbce74ed263bd9a12783bfd3ef03d359e862c0c3f569a3449f94d118bfa",
+      "size": 90085695
     }
   }
 }

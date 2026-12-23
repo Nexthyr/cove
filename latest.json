@@ -1,37 +1,37 @@
 {
-  "version": "0.27.4",
+  "version": "0.27.5",
   "date": "2026-12-23",
-  "pub_date": "2026-12-23T05:20:00Z",
-  "build": 2740,
-  "notes": "这版两件事。①下载更新不再自己重启：点下载就只下载，装之前会弹一次确认，告诉你「装的时候会关掉当前窗口，装完自动重开、刚才开着的标签原样回来」，点「稍后」安装包就留在电脑上；设置里的「自动下载后静默安装」默认关掉。②标签一眼能分清：现在只有当前那个标签是白块、标题最重，其他标签都直接贴在标签条上、字色浅一档，固定标签和普通标签之间加了一道竖线。",
+  "pub_date": "2026-12-23T11:00:00Z",
+  "build": 2750,
+  "notes": "这版专治「浏览器自己弹出来」。①贴边吸附以前每 0.5 秒按坐标轮询，窗口最小化（Win+D 回桌面就是全体最小化）或者拖到边上停着，它会自己 maximize() 把窗口拽回前台；现在只在「你刚拖过窗口 6 秒内」才判断吸附，最小化/隐藏/全屏时一律不碰，也不许激活后台窗口。②后台标签页的视频/播放器自己请求全屏时，以前会让整个 Cove 变全屏并跳到最前面，现在只有当前显示的那个网页能全屏，后台标签的请求直接拒掉。③并标签不再抢焦点，第二次启动没带网址时也不再把窗口叫到前面。",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/rsVpfC0M05",
-    "size": 90087877,
-    "sha256": "d3cddfd536b18f2b59e1c4209eaeba0362292a971f2289f99c0831f422883fc9"
+    "url": "https://aka.doubaocdn.com/s/hemQuIXror",
+    "size": 90088547,
+    "sha256": "3cc92ff8cb5e533c0adf416d65809cdd1070f402f44978ec86630330de21ec5f"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/YKQJrEaSRU",
-    "size": 89826641,
-    "sha256": "ec2a176ea49f153dc15eb6e825ca7f96cc410ed8ffdf4cad1b7912ee8e8f35ce"
+    "url": "https://aka.doubaocdn.com/s/9jahuJhTex",
+    "size": 89827298,
+    "sha256": "cdf048cb7ba1c3bad8acd9a27e91c51733e282d526b7403f2c17ef48caee6f9b"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/N3d2wWCOjl",
-    "size": 179914886,
-    "sha256": "1c2cef1bd03c806e059caa9cd57122fe9df7ce4640cd6acae5599242ceea034e"
+    "url": "https://aka.doubaocdn.com/s/ekgBVU201C",
+    "size": 179916213,
+    "sha256": "62b6a12a5e3e498814b530782478121884f912d8fa4f914996e693f228ed07e5"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/X6N4ItBEqe",
-    "size": 7199489,
-    "sha256": "f1de7fc283d8e0ca43c49f117f065b2c96a5b0cca31be471295f80f2d2203162"
+    "url": "https://aka.doubaocdn.com/s/Rr8dKm21bf",
+    "size": 7201215,
+    "sha256": "7247fa2ca663c94c0ee97f6d58335318febae34394efb4a2bb3dee6435d8f080"
   },
-  "url": "https://aka.doubaocdn.com/s/rsVpfC0M05",
-  "size": 90087877,
-  "sha256": "d3cddfd536b18f2b59e1c4209eaeba0362292a971f2289f99c0831f422883fc9",
+  "url": "https://aka.doubaocdn.com/s/hemQuIXror",
+  "size": 90088547,
+  "sha256": "3cc92ff8cb5e533c0adf416d65809cdd1070f402f44978ec86630330de21ec5f",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/rsVpfC0M05",
-      "sha256": "d3cddfd536b18f2b59e1c4209eaeba0362292a971f2289f99c0831f422883fc9",
-      "size": 90087877
+      "url": "https://aka.doubaocdn.com/s/hemQuIXror",
+      "sha256": "3cc92ff8cb5e533c0adf416d65809cdd1070f402f44978ec86630330de21ec5f",
+      "size": 90088547
     }
   }
 }

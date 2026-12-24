@@ -1,37 +1,37 @@
 {
-  "version": "0.27.5",
-  "date": "2026-12-23",
-  "pub_date": "2026-12-23T11:00:00Z",
-  "build": 2750,
-  "notes": "这版专治「浏览器自己弹出来」。①贴边吸附以前每 0.5 秒按坐标轮询，窗口最小化（Win+D 回桌面就是全体最小化）或者拖到边上停着，它会自己 maximize() 把窗口拽回前台；现在只在「你刚拖过窗口 6 秒内」才判断吸附，最小化/隐藏/全屏时一律不碰，也不许激活后台窗口。②后台标签页的视频/播放器自己请求全屏时，以前会让整个 Cove 变全屏并跳到最前面，现在只有当前显示的那个网页能全屏，后台标签的请求直接拒掉。③并标签不再抢焦点，第二次启动没带网址时也不再把窗口叫到前面。",
+  "version": "0.27.6",
+  "date": "2026-12-24",
+  "pub_date": "2026-12-24T11:20:00Z",
+  "build": 2760,
+  "notes": "这版治粘贴。从别的网站复制过来，文字两边的 Markdown 星号（**粗体**、~~删除线~~、__粗体__）、零宽字符、硬换行，现在粘进来会自动清掉：内置页的输入框、网页里的输入框都管，代码编辑器和整段 ``` 代码块不碰，2*3、snake_case、a[href*=\"x\"] 这种带星号/下划线的写法也不会被误拆。另外加了 Ctrl+Shift+V 粘贴为纯文本（Chrome 同款），地址栏粘贴会自动去掉外面的引号、尖括号、Markdown 链接语法并只取第一行，识别为网址就直接打开。",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/hemQuIXror",
-    "size": 90088547,
-    "sha256": "3cc92ff8cb5e533c0adf416d65809cdd1070f402f44978ec86630330de21ec5f"
+    "url": "https://aka.doubaocdn.com/s/UQaTcp7R9l",
+    "size": 90090844,
+    "sha256": "7285251c157ca366f87f51cb9f9e30ad1de289940b86fe0da8701da8f815d78a"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/9jahuJhTex",
-    "size": 89827298,
-    "sha256": "cdf048cb7ba1c3bad8acd9a27e91c51733e282d526b7403f2c17ef48caee6f9b"
+    "url": "https://aka.doubaocdn.com/s/QPhCItlyoS",
+    "size": 89829619,
+    "sha256": "510f9d96bef677ce7c8ead28cba3d7841efddb463bfc8af39a4882c254458de8"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/ekgBVU201C",
-    "size": 179916213,
-    "sha256": "62b6a12a5e3e498814b530782478121884f912d8fa4f914996e693f228ed07e5"
+    "url": "https://aka.doubaocdn.com/s/JE97A57FfY",
+    "size": 179920831,
+    "sha256": "857a9b90e24310cbb10ea58279b0a49a66834d978a3c87f34a02cd0f9976ef4f"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/Rr8dKm21bf",
-    "size": 7201215,
-    "sha256": "7247fa2ca663c94c0ee97f6d58335318febae34394efb4a2bb3dee6435d8f080"
+    "url": "https://aka.doubaocdn.com/s/MKBtxzVzGJ",
+    "size": 7204229,
+    "sha256": "0d66b1663c96932982df6e6cd1d9fb292e16933f6d47723c71ae0f58c2f830a7"
   },
-  "url": "https://aka.doubaocdn.com/s/hemQuIXror",
-  "size": 90088547,
-  "sha256": "3cc92ff8cb5e533c0adf416d65809cdd1070f402f44978ec86630330de21ec5f",
+  "url": "https://aka.doubaocdn.com/s/UQaTcp7R9l",
+  "size": 90090844,
+  "sha256": "7285251c157ca366f87f51cb9f9e30ad1de289940b86fe0da8701da8f815d78a",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/hemQuIXror",
-      "sha256": "3cc92ff8cb5e533c0adf416d65809cdd1070f402f44978ec86630330de21ec5f",
-      "size": 90088547
+      "url": "https://aka.doubaocdn.com/s/UQaTcp7R9l",
+      "sha256": "7285251c157ca366f87f51cb9f9e30ad1de289940b86fe0da8701da8f815d78a",
+      "size": 90090844
     }
   }
 }

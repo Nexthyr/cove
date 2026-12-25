@@ -1,37 +1,37 @@
 {
-  "version": "0.27.6",
-  "date": "2026-12-24",
-  "pub_date": "2026-12-24T11:20:00Z",
-  "build": 2760,
-  "notes": "这版治粘贴。从别的网站复制过来，文字两边的 Markdown 星号（**粗体**、~~删除线~~、__粗体__）、零宽字符、硬换行，现在粘进来会自动清掉：内置页的输入框、网页里的输入框都管，代码编辑器和整段 ``` 代码块不碰，2*3、snake_case、a[href*=\"x\"] 这种带星号/下划线的写法也不会被误拆。另外加了 Ctrl+Shift+V 粘贴为纯文本（Chrome 同款），地址栏粘贴会自动去掉外面的引号、尖括号、Markdown 链接语法并只取第一行，识别为网址就直接打开。",
+  "version": "0.27.7",
+  "date": "2026-12-25",
+  "pub_date": "2026-12-25T05:10:00Z",
+  "build": 2770,
+  "notes": "这版治「提示看不见」。安装确认框按系统对话框的规矩重做：居中、深遮罩盖住整个窗口（连标签栏和工具栏一起暗下来）、左边一个下载图标、主按钮实心「现在安装」、次按钮「稍后」，键盘 Enter 装、Esc 稍后，点空白不再关掉。更新包下完不再只把按钮改个字——右下角提示条改成「更新包已下载好，随时可以安装 0.27.7」带对勾，同时直接把确认框摆出来；窗口在后台就闪任务栏并发一条 Windows 系统通知，点通知回到窗口并弹确认框。顺手修了提示条压住地址栏的老毛病，改成贴顶栏下方右侧（Chrome 气泡位置）。交互反馈整体加强：工具栏图标、标签、更新条按下都有明显压暗，悬停和按下分得开，地址栏获得焦点有清楚的焦点环。",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/UQaTcp7R9l",
-    "size": 90090844,
-    "sha256": "7285251c157ca366f87f51cb9f9e30ad1de289940b86fe0da8701da8f815d78a"
+    "url": "https://aka.doubaocdn.com/s/48gfODWdsA",
+    "size": 90092027,
+    "sha256": "22db8aafdb5664a6e9d98d0a7990ee6eca3f232dd7299e28284f18837591eae0"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/QPhCItlyoS",
-    "size": 89829619,
-    "sha256": "510f9d96bef677ce7c8ead28cba3d7841efddb463bfc8af39a4882c254458de8"
+    "url": "https://aka.doubaocdn.com/s/Fpx1tQ7UtD",
+    "size": 89830785,
+    "sha256": "232212773c1ac951f8c7081bb97329abafd5b760ac797c679cf0e346d4a2f8e9"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/JE97A57FfY",
-    "size": 179920831,
-    "sha256": "857a9b90e24310cbb10ea58279b0a49a66834d978a3c87f34a02cd0f9976ef4f"
+    "url": "https://aka.doubaocdn.com/s/JVyPItP63j",
+    "size": 179923180,
+    "sha256": "4e37083401d734dd8fe25d7d64afc87c9d52f9e90dc8e2ce03af6954a2c1b1f8"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/MKBtxzVzGJ",
-    "size": 7204229,
-    "sha256": "0d66b1663c96932982df6e6cd1d9fb292e16933f6d47723c71ae0f58c2f830a7"
+    "url": "https://aka.doubaocdn.com/s/JNptgvGw1A",
+    "size": 7206167,
+    "sha256": "f7d7fd503bd12b4037550ca03ddd7365af46e3db257813f8b393ad413b4e25b8"
   },
-  "url": "https://aka.doubaocdn.com/s/UQaTcp7R9l",
-  "size": 90090844,
-  "sha256": "7285251c157ca366f87f51cb9f9e30ad1de289940b86fe0da8701da8f815d78a",
+  "url": "https://aka.doubaocdn.com/s/48gfODWdsA",
+  "size": 90092027,
+  "sha256": "22db8aafdb5664a6e9d98d0a7990ee6eca3f232dd7299e28284f18837591eae0",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/UQaTcp7R9l",
-      "sha256": "7285251c157ca366f87f51cb9f9e30ad1de289940b86fe0da8701da8f815d78a",
-      "size": 90090844
+      "url": "https://aka.doubaocdn.com/s/48gfODWdsA",
+      "sha256": "22db8aafdb5664a6e9d98d0a7990ee6eca3f232dd7299e28284f18837591eae0",
+      "size": 90092027
     }
   }
 }

@@ -1,37 +1,37 @@
 {
-  "version": "0.27.7",
-  "date": "2026-12-25",
-  "pub_date": "2026-12-25T05:10:00Z",
-  "build": 2770,
-  "notes": "这版治「提示看不见」。安装确认框按系统对话框的规矩重做：居中、深遮罩盖住整个窗口（连标签栏和工具栏一起暗下来）、左边一个下载图标、主按钮实心「现在安装」、次按钮「稍后」，键盘 Enter 装、Esc 稍后，点空白不再关掉。更新包下完不再只把按钮改个字——右下角提示条改成「更新包已下载好，随时可以安装 0.27.7」带对勾，同时直接把确认框摆出来；窗口在后台就闪任务栏并发一条 Windows 系统通知，点通知回到窗口并弹确认框。顺手修了提示条压住地址栏的老毛病，改成贴顶栏下方右侧（Chrome 气泡位置）。交互反馈整体加强：工具栏图标、标签、更新条按下都有明显压暗，悬停和按下分得开，地址栏获得焦点有清楚的焦点环。",
+  "version": "0.27.8",
+  "date": "2026-12-26",
+  "pub_date": "2026-12-26T05:05:00Z",
+  "build": 2780,
+  "notes": "这版治「页面自己乱跑」。① 地址栏点进去只有光标：以前几版叠了三四层焦点规则（外圈高亮+内圈描边），点进去像被框了两层，现在统一收掉，形态不变、只出光标。② 不再莫名滑到底：网页里加了「防拽走」守卫，没有滚轮/触控板/拖动这类输入，页面却整屏跳到最底（或视频正在播却整屏跳走），会立刻退回原位置；自己滚、站内跳转、回到顶部都不受影响。③ 按 Tab 不再把页面甩走：Tab 只是移动焦点，跳过大半屏就把滚动位置退回原处，焦点仍留在元素上。④ 方向键还给播放器：页面里有视频时，左右键只做快进/快退，不再顺带滚页面。⑤ 去掉注入的 scroll-behavior:smooth（Chrome 不这么做，它会让站点自己的滚动一顿一顿），媒体状态上报从每 2.5 秒改成事件驱动+8 秒兜底，播放时不再持续打扰主进程。",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/48gfODWdsA",
-    "size": 90092027,
-    "sha256": "22db8aafdb5664a6e9d98d0a7990ee6eca3f232dd7299e28284f18837591eae0"
+    "url": "https://aka.doubaocdn.com/s/ORTB2cUqF6",
+    "size": 90093463,
+    "sha256": "fea4b23e296e44daed90f39e334a227eaeab798e9d5c976597f6ebb1db930274"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/Fpx1tQ7UtD",
-    "size": 89830785,
-    "sha256": "232212773c1ac951f8c7081bb97329abafd5b760ac797c679cf0e346d4a2f8e9"
+    "url": "https://aka.doubaocdn.com/s/M3quXE206T",
+    "size": 89832243,
+    "sha256": "b8f3bd8a73658a0e1cd94ffb979eb082f14427774a5c70b123d490d10852b58c"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/JVyPItP63j",
-    "size": 179923180,
-    "sha256": "4e37083401d734dd8fe25d7d64afc87c9d52f9e90dc8e2ce03af6954a2c1b1f8"
+    "url": "https://aka.doubaocdn.com/s/AlrCqLJ38L",
+    "size": 179926074,
+    "sha256": "9e8b59478a45f85e18fd0d10cccb230ecaaa25011e34bd93e03c115ffcbe8556"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/JNptgvGw1A",
-    "size": 7206167,
-    "sha256": "f7d7fd503bd12b4037550ca03ddd7365af46e3db257813f8b393ad413b4e25b8"
+    "url": "https://aka.doubaocdn.com/s/YLiVAKfb8O",
+    "size": 7207910,
+    "sha256": "d7de7b9ab88102de0f1293a9a64b6250d0a889fc9ff218a12d14a8ed222048fd"
   },
-  "url": "https://aka.doubaocdn.com/s/48gfODWdsA",
-  "size": 90092027,
-  "sha256": "22db8aafdb5664a6e9d98d0a7990ee6eca3f232dd7299e28284f18837591eae0",
+  "url": "https://aka.doubaocdn.com/s/ORTB2cUqF6",
+  "size": 90093463,
+  "sha256": "fea4b23e296e44daed90f39e334a227eaeab798e9d5c976597f6ebb1db930274",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/48gfODWdsA",
-      "sha256": "22db8aafdb5664a6e9d98d0a7990ee6eca3f232dd7299e28284f18837591eae0",
-      "size": 90092027
+      "url": "https://aka.doubaocdn.com/s/ORTB2cUqF6",
+      "sha256": "fea4b23e296e44daed90f39e334a227eaeab798e9d5c976597f6ebb1db930274",
+      "size": 90093463
     }
   }
 }

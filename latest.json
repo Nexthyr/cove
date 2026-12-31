@@ -1,37 +1,37 @@
 {
-  "version": "0.27.8",
-  "date": "2026-12-26",
-  "pub_date": "2026-12-26T05:05:00Z",
-  "build": 2780,
-  "notes": "这版治「页面自己乱跑」。① 地址栏点进去只有光标：以前几版叠了三四层焦点规则（外圈高亮+内圈描边），点进去像被框了两层，现在统一收掉，形态不变、只出光标。② 不再莫名滑到底：网页里加了「防拽走」守卫，没有滚轮/触控板/拖动这类输入，页面却整屏跳到最底（或视频正在播却整屏跳走），会立刻退回原位置；自己滚、站内跳转、回到顶部都不受影响。③ 按 Tab 不再把页面甩走：Tab 只是移动焦点，跳过大半屏就把滚动位置退回原处，焦点仍留在元素上。④ 方向键还给播放器：页面里有视频时，左右键只做快进/快退，不再顺带滚页面。⑤ 去掉注入的 scroll-behavior:smooth（Chrome 不这么做，它会让站点自己的滚动一顿一顿），媒体状态上报从每 2.5 秒改成事件驱动+8 秒兜底，播放时不再持续打扰主进程。",
+  "version": "0.27.9",
+  "date": "2026-12-31",
+  "pub_date": "2026-12-31T05:20:00Z",
+  "build": 2790,
+  "notes": "这版挖到了「老是滑到底」的真凶并拔掉。以前网页每次 did-stop-loading（视频站懒加载会反复触发）都会无条件把页面 scrollTo 回 S.progress 里记录的阅读位置，而那个位置常常就是页面底部——所以是看着看着就跳下去，而且跟你的操作无关。现在只有崩溃恢复这种明确要求才回位，且一次有效、永不停在绝对最底。网页端的防拽走守卫也从「单次位移」改成「锚点+静置」：没人动页面而它自己往下走了一屏多、或停在文档最底，就退回锚点；自己滚、惯性滚动、站内跳转都不受影响。更新下载增加落地校验：文件头必须是 MZ、体积不小于 40MB，下载到错误页会直接判失败并删掉，不再摆个假安装包让人点。安装确认框会显示安装包体积。",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/ORTB2cUqF6",
-    "size": 90093463,
-    "sha256": "fea4b23e296e44daed90f39e334a227eaeab798e9d5c976597f6ebb1db930274"
+    "url": "https://aka.doubaocdn.com/s/ZiW9z5X0Md",
+    "size": 90093882,
+    "sha256": "d283f7ad523e4c859c18cd35e6664e144830eb43bd25d8facd7893aae3a40e0f"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/M3quXE206T",
-    "size": 89832243,
-    "sha256": "b8f3bd8a73658a0e1cd94ffb979eb082f14427774a5c70b123d490d10852b58c"
+    "url": "https://aka.doubaocdn.com/s/XLDTU4aWRJ",
+    "size": 89832660,
+    "sha256": "9faad563c6e63236d1ef9241d0b6971d4a97fbef2ff918632e3d9932e5b03175"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/AlrCqLJ38L",
-    "size": 179926074,
-    "sha256": "9e8b59478a45f85e18fd0d10cccb230ecaaa25011e34bd93e03c115ffcbe8556"
+    "url": "https://aka.doubaocdn.com/s/FHH26V3hmC",
+    "size": 179926910,
+    "sha256": "8de791a7d95f0875b57d8a7a15b61d8cdde449de0f9e9e74275fd2330fa5ffcc"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/YLiVAKfb8O",
-    "size": 7207910,
-    "sha256": "d7de7b9ab88102de0f1293a9a64b6250d0a889fc9ff218a12d14a8ed222048fd"
+    "url": "https://aka.doubaocdn.com/s/cGRxaOJFCv",
+    "size": 7209062,
+    "sha256": "51392b39f63f9ad425289b53a806a32acbd45820c1a5f0cc9f0956708bd69899"
   },
-  "url": "https://aka.doubaocdn.com/s/ORTB2cUqF6",
-  "size": 90093463,
-  "sha256": "fea4b23e296e44daed90f39e334a227eaeab798e9d5c976597f6ebb1db930274",
+  "url": "https://aka.doubaocdn.com/s/ZiW9z5X0Md",
+  "size": 90093882,
+  "sha256": "d283f7ad523e4c859c18cd35e6664e144830eb43bd25d8facd7893aae3a40e0f",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/ORTB2cUqF6",
-      "sha256": "fea4b23e296e44daed90f39e334a227eaeab798e9d5c976597f6ebb1db930274",
-      "size": 90093463
+      "url": "https://aka.doubaocdn.com/s/ZiW9z5X0Md",
+      "sha256": "d283f7ad523e4c859c18cd35e6664e144830eb43bd25d8facd7893aae3a40e0f",
+      "size": 90093882
     }
   }
 }

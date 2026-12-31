@@ -5,33 +5,33 @@
   "build": 2790,
   "notes": "这版挖到了「老是滑到底」的真凶并拔掉。以前网页每次 did-stop-loading（视频站懒加载会反复触发）都会无条件把页面 scrollTo 回 S.progress 里记录的阅读位置，而那个位置常常就是页面底部——所以是看着看着就跳下去，而且跟你的操作无关。现在只有崩溃恢复这种明确要求才回位，且一次有效、永不停在绝对最底。网页端的防拽走守卫也从「单次位移」改成「锚点+静置」：没人动页面而它自己往下走了一屏多、或停在文档最底，就退回锚点；自己滚、惯性滚动、站内跳转都不受影响。更新下载增加落地校验：文件头必须是 MZ、体积不小于 40MB，下载到错误页会直接判失败并删掉，不再摆个假安装包让人点。安装确认框会显示安装包体积。",
   "setup": {
-    "url": "https://aka.doubaocdn.com/s/ZiW9z5X0Md",
-    "size": 90093882,
-    "sha256": "d283f7ad523e4c859c18cd35e6664e144830eb43bd25d8facd7893aae3a40e0f"
+    "url": "https://aka.doubaocdn.com/s/Mp6jc7Uyyf",
+    "size": 90094686,
+    "sha256": "4f93ef68128902c16b67a3bfaf84a52ec5244b46c90ae22a71cf3c852f500033"
   },
   "portable": {
-    "url": "https://aka.doubaocdn.com/s/XLDTU4aWRJ",
-    "size": 89832660,
-    "sha256": "9faad563c6e63236d1ef9241d0b6971d4a97fbef2ff918632e3d9932e5b03175"
+    "url": "https://aka.doubaocdn.com/s/tMfIk9Girp",
+    "size": 89833452,
+    "sha256": "0eaec6ec4c102c2d9b9910f0dd2654c89a3d097515391013f010476ab6ebaea5"
   },
   "full": {
-    "url": "https://aka.doubaocdn.com/s/FHH26V3hmC",
-    "size": 179926910,
-    "sha256": "8de791a7d95f0875b57d8a7a15b61d8cdde449de0f9e9e74275fd2330fa5ffcc"
+    "url": "https://aka.doubaocdn.com/s/CuCHCj6EH4",
+    "size": 179928506,
+    "sha256": "6a46f3b8eb841b89af5bc57c683c21ae85c2130314a834276c129596fb8b85d0"
   },
   "src": {
-    "url": "https://aka.doubaocdn.com/s/cGRxaOJFCv",
-    "size": 7209062,
-    "sha256": "51392b39f63f9ad425289b53a806a32acbd45820c1a5f0cc9f0956708bd69899"
+    "url": "https://aka.doubaocdn.com/s/9bavu81GmA",
+    "size": 7209403,
+    "sha256": "684b5334b72a44f27dd228af80fe333dc25e7238fd88094a51716d06873e5aa3"
   },
-  "url": "https://aka.doubaocdn.com/s/ZiW9z5X0Md",
-  "size": 90093882,
-  "sha256": "d283f7ad523e4c859c18cd35e6664e144830eb43bd25d8facd7893aae3a40e0f",
+  "url": "https://aka.doubaocdn.com/s/Mp6jc7Uyyf",
+  "size": 90094686,
+  "sha256": "4f93ef68128902c16b67a3bfaf84a52ec5244b46c90ae22a71cf3c852f500033",
   "platforms": {
     "win": {
-      "url": "https://aka.doubaocdn.com/s/ZiW9z5X0Md",
-      "sha256": "d283f7ad523e4c859c18cd35e6664e144830eb43bd25d8facd7893aae3a40e0f",
-      "size": 90093882
+      "url": "https://aka.doubaocdn.com/s/Mp6jc7Uyyf",
+      "sha256": "4f93ef68128902c16b67a3bfaf84a52ec5244b46c90ae22a71cf3c852f500033",
+      "size": 90094686
     }
   }
 }
